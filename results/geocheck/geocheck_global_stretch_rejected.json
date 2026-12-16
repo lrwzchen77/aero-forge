@@ -1,0 +1,2998 @@
+{
+  "status": "fail",
+  "scope": "custom_geometry_profile_and_basic_mesh_checks",
+  "profile": "Case 2a 同基准改型试用范围",
+  "metrics": {
+    "vehicle_length": {
+      "label": "整车长度",
+      "unit": "mm",
+      "baseline": 4594.571,
+      "candidate": 4644.571,
+      "delta": 50.0,
+      "limits": [
+        -120,
+        150
+      ],
+      "status": "in_range",
+      "baseline_regions": {},
+      "candidate_regions": {}
+    },
+    "vehicle_width": {
+      "label": "整车宽度",
+      "unit": "mm",
+      "baseline": 1940.6019999999999,
+      "candidate": 1940.6019999999999,
+      "delta": 0.0,
+      "limits": [
+        -100,
+        100
+      ],
+      "status": "in_range",
+      "baseline_regions": {},
+      "candidate_regions": {}
+    },
+    "vehicle_height": {
+      "label": "整车高度",
+      "unit": "mm",
+      "baseline": 1447.032,
+      "candidate": 1447.032,
+      "delta": 0.0,
+      "limits": [
+        -60,
+        60
+      ],
+      "status": "in_range",
+      "baseline_regions": {},
+      "candidate_regions": {}
+    },
+    "front_overhang": {
+      "label": "前悬",
+      "unit": "mm",
+      "baseline": 826.4465,
+      "candidate": 826.4465,
+      "delta": 0.0,
+      "limits": [
+        -75,
+        75
+      ],
+      "status": "in_range",
+      "baseline_regions": {
+        "front_tires": "Tiresfront"
+      },
+      "candidate_regions": {
+        "front_tires": "Tiresfront"
+      }
+    },
+    "front_fascia_width": {
+      "label": "前脸分区宽度",
+      "unit": "mm",
+      "baseline": 1430.5639999999999,
+      "candidate": 1430.5639999999999,
+      "delta": 0.0,
+      "limits": [
+        -40,
+        40
+      ],
+      "status": "in_range",
+      "baseline_regions": {
+        "front_fascia": "BodyFasciafront2"
+      },
+      "candidate_regions": {
+        "front_fascia": "BodyFasciafront2"
+      }
+    },
+    "hood_slope": {
+      "label": "机盖拟合坡度",
+      "unit": "deg",
+      "baseline": 7.498542357649551,
+      "candidate": 7.498542357649555,
+      "delta": 3.552713678800501e-15,
+      "limits": [
+        -3,
+        3
+      ],
+      "status": "in_range",
+      "baseline_regions": {
+        "hood": "BodyHood"
+      },
+      "candidate_regions": {
+        "hood": "BodyHood"
+      }
+    },
+    "front_undertray_leading_height": {
+      "label": "前护板前缘高度",
+      "unit": "mm",
+      "baseline": -108.389,
+      "candidate": -108.389,
+      "delta": 0.0,
+      "limits": [
+        -25,
+        25
+      ],
+      "status": "in_range",
+      "baseline_regions": {
+        "front_undertray": "EngineUndershield"
+      },
+      "candidate_regions": {
+        "front_undertray": "EngineUndershield"
+      }
+    },
+    "windscreen_slope": {
+      "label": "前风挡拟合坡度",
+      "unit": "deg",
+      "baseline": 29.043014598067078,
+      "candidate": 29.04301459806706,
+      "delta": -1.7763568394002505e-14,
+      "limits": [
+        -6,
+        6
+      ],
+      "status": "in_range",
+      "baseline_regions": {
+        "windscreen": "BodyWindowfront"
+      },
+      "candidate_regions": {
+        "windscreen": "BodyWindowfront"
+      }
+    },
+    "roof_width": {
+      "label": "车顶分区宽度",
+      "unit": "mm",
+      "baseline": 1110.336,
+      "candidate": 1110.336,
+      "delta": 0.0,
+      "limits": [
+        -75,
+        75
+      ],
+      "status": "in_range",
+      "baseline_regions": {
+        "roof": "NotchbackRoof"
+      },
+      "candidate_regions": {
+        "roof": "NotchbackRoof"
+      }
+    },
+    "rear_window_slope": {
+      "label": "后风挡拟合坡度",
+      "unit": "deg",
+      "baseline": -24.137280256507538,
+      "candidate": -23.623395018192014,
+      "delta": 0.5138852383155239,
+      "limits": [
+        -6,
+        6
+      ],
+      "status": "in_range",
+      "baseline_regions": {
+        "rear_window": "NotchbackWindowrear"
+      },
+      "candidate_regions": {
+        "rear_window": "NotchbackWindowrear"
+      }
+    },
+    "decklid_top_height": {
+      "label": "行李箱盖最高点",
+      "unit": "mm",
+      "baseline": 743.589,
+      "candidate": 743.589,
+      "delta": 0.0,
+      "limits": [
+        -40,
+        40
+      ],
+      "status": "in_range",
+      "baseline_regions": {
+        "decklid": "NotchbackTrunk"
+      },
+      "candidate_regions": {
+        "decklid": "NotchbackTrunk"
+      }
+    },
+    "decklid_width": {
+      "label": "行李箱盖宽度",
+      "unit": "mm",
+      "baseline": 1362.568,
+      "candidate": 1362.568,
+      "delta": 0.0,
+      "limits": [
+        -70,
+        70
+      ],
+      "status": "in_range",
+      "baseline_regions": {
+        "decklid": "NotchbackTrunk"
+      },
+      "candidate_regions": {
+        "decklid": "NotchbackTrunk"
+      }
+    },
+    "rear_overhang": {
+      "label": "后悬",
+      "unit": "mm",
+      "baseline": 895.8599999999992,
+      "candidate": 910.76953,
+      "delta": 14.909530000000814,
+      "limits": [
+        -75,
+        75
+      ],
+      "status": "in_range",
+      "baseline_regions": {
+        "rear_tires": "Tiresrear"
+      },
+      "candidate_regions": {
+        "rear_tires": "Tiresrear"
+      }
+    },
+    "rear_lower_panel_height": {
+      "label": "后围下部最低点",
+      "unit": "mm",
+      "baseline": 45.5644,
+      "candidate": 45.5644,
+      "delta": 0.0,
+      "limits": [
+        -30,
+        30
+      ],
+      "status": "in_range",
+      "baseline_regions": {
+        "rear_lower_panel": "BodyRearAccess"
+      },
+      "candidate_regions": {
+        "rear_lower_panel": "BodyRearAccess"
+      }
+    },
+    "underbody_lowest_height": {
+      "label": "底板最低点",
+      "unit": "mm",
+      "baseline": -144.68800000000002,
+      "candidate": -144.68800000000002,
+      "delta": 0.0,
+      "limits": [
+        -35,
+        35
+      ],
+      "status": "in_range",
+      "baseline_regions": {
+        "underbody": "OCDADetailedUnderbody"
+      },
+      "candidate_regions": {
+        "underbody": "OCDADetailedUnderbody"
+      }
+    },
+    "rocker_pitch": {
+      "label": "门槛参考线俯仰",
+      "unit": "deg",
+      "baseline": -0.15010246966793264,
+      "candidate": -0.14844790745797656,
+      "delta": 0.0016545622099560786,
+      "limits": [
+        -1,
+        1
+      ],
+      "status": "in_range",
+      "baseline_regions": {
+        "pitch_reference": "BodyRocker"
+      },
+      "candidate_regions": {
+        "pitch_reference": "BodyRocker"
+      }
+    }
+  },
+  "mesh": {
+    "baseline": {
+      "faces": 752760,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "boundary_edges": 478,
+      "nonmanifold_edges": 0,
+      "winding_conflicts": 0
+    },
+    "candidate": {
+      "faces": 752760,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "boundary_edges": 750,
+      "nonmanifold_edges": 0,
+      "winding_conflicts": 0
+    },
+    "increases": {
+      "boundary_edges": 272
+    },
+    "missing_parts": [],
+    "new_parts": [],
+    "self_intersection_checked": false,
+    "backend": "Trimesh 5.2.5",
+    "scope": "parts",
+    "baseline_parts": {
+      "BodyA-Pillar": {
+        "faces": 4818,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 366,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyDoorhandles": {
+        "faces": 13708,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 478,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyFasciafront1": {
+        "faces": 15530,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 1144,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyFasciafront2": {
+        "faces": 7052,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 262,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyFender": {
+        "faces": 6655,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 721,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyHeadlamps": {
+        "faces": 1979,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 245,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyHood": {
+        "faces": 2430,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 206,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyRear": {
+        "faces": 14808,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 936,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyRearAccess": {
+        "faces": 1892,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 120,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyRocker": {
+        "faces": 1985,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 221,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyRoof": {
+        "faces": 1134,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 106,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodySide": {
+        "faces": 6672,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 938,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyWindowfront": {
+        "faces": 2128,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 190,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyWindowfrontframe": {
+        "faces": 3352,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 416,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyWindowSide": {
+        "faces": 694,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 138,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyWindowsideframe": {
+        "faces": 1980,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 346,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BrakeDiscfront": {
+        "faces": 2775,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 351,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BrakeDiscrear": {
+        "faces": 2794,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 348,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "ClosedGrillLowerInsert": {
+        "faces": 1236,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 94,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "ClosedGrillUpperInsert": {
+        "faces": 2078,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 122,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "EngineUndershield": {
+        "faces": 1729,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 133,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "ExhaustSystem1": {
+        "faces": 230,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 134,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "ExhaustSystem2": {
+        "faces": 25427,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 259,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "ExhaustSystem3": {
+        "faces": 3896,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 122,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "Mirrors1": {
+        "faces": 61776,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 540,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "Mirrors2": {
+        "faces": 12096,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 428,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "NotchbackB-Pillar": {
+        "faces": 1794,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 144,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "NotchbackBodyside": {
+        "faces": 968,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 138,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "NotchbackC-Pillar": {
+        "faces": 8384,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 520,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "NotchbackRoof": {
+        "faces": 2716,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 168,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "NotchbackTrunk": {
+        "faces": 4362,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 218,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "NotchbackWindowrear": {
+        "faces": 2014,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 186,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "NotchbackWindowrearframe": {
+        "faces": 2258,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 398,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "NotchbackWindowside": {
+        "faces": 771,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 363,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "NotchbackWindowsideframe": {
+        "faces": 5739,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 575,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "OCDADetailedUnderbody": {
+        "faces": 184054,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 2040,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "Powertrain": {
+        "faces": 8229,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 131,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "Rimsfront": {
+        "faces": 75063,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 805,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "Rimsrear": {
+        "faces": 75040,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 794,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "TirePlinthfront": {
+        "faces": 545,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 189,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "TirePlinthrear": {
+        "faces": 548,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 192,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "Tiresfront": {
+        "faces": 84595,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 807,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "Tiresrear": {
+        "faces": 85420,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 800,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "WheelSupportfront1": {
+        "faces": 4316,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 334,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "WheelSupportfront2": {
+        "faces": 2684,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 260,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "WheelSupportrear": {
+        "faces": 2406,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 298,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      }
+    },
+    "candidate_parts": {
+      "BodyA-Pillar": {
+        "faces": 4818,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 366,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyDoorhandles": {
+        "faces": 13708,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 478,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyFasciafront1": {
+        "faces": 15530,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 1144,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyFasciafront2": {
+        "faces": 7052,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 262,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyFender": {
+        "faces": 6655,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 721,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyHeadlamps": {
+        "faces": 1979,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 245,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyHood": {
+        "faces": 2430,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 206,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyRear": {
+        "faces": 14808,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 936,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyRearAccess": {
+        "faces": 1892,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 120,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyRocker": {
+        "faces": 1985,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 221,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyRoof": {
+        "faces": 1134,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 106,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodySide": {
+        "faces": 6672,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 938,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyWindowfront": {
+        "faces": 2128,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 190,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyWindowfrontframe": {
+        "faces": 3352,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 416,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyWindowSide": {
+        "faces": 694,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 138,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BodyWindowsideframe": {
+        "faces": 1980,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 346,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BrakeDiscfront": {
+        "faces": 2775,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 351,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "BrakeDiscrear": {
+        "faces": 2794,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 348,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "ClosedGrillLowerInsert": {
+        "faces": 1236,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 94,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "ClosedGrillUpperInsert": {
+        "faces": 2078,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 122,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "EngineUndershield": {
+        "faces": 1729,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 133,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "ExhaustSystem1": {
+        "faces": 230,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 134,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "ExhaustSystem2": {
+        "faces": 25427,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 259,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "ExhaustSystem3": {
+        "faces": 3896,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 122,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "Mirrors1": {
+        "faces": 61776,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 540,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "Mirrors2": {
+        "faces": 12096,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 428,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "NotchbackB-Pillar": {
+        "faces": 1794,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 144,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "NotchbackBodyside": {
+        "faces": 968,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 138,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "NotchbackC-Pillar": {
+        "faces": 8384,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 520,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "NotchbackRoof": {
+        "faces": 2716,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 168,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "NotchbackTrunk": {
+        "faces": 4362,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 218,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "NotchbackWindowrear": {
+        "faces": 2014,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 186,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "NotchbackWindowrearframe": {
+        "faces": 2258,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 398,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "NotchbackWindowside": {
+        "faces": 771,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 363,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "NotchbackWindowsideframe": {
+        "faces": 5739,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 575,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "OCDADetailedUnderbody": {
+        "faces": 184054,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 2040,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "Powertrain": {
+        "faces": 8229,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 131,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "Rimsfront": {
+        "faces": 75063,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 805,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "Rimsrear": {
+        "faces": 75040,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 794,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "TirePlinthfront": {
+        "faces": 545,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 189,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "TirePlinthrear": {
+        "faces": 548,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 192,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "Tiresfront": {
+        "faces": 84595,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 807,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "Tiresrear": {
+        "faces": 85420,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 800,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "WheelSupportfront1": {
+        "faces": 4316,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 334,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "WheelSupportfront2": {
+        "faces": 2684,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 260,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      },
+      "WheelSupportrear": {
+        "faces": 2406,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 298,
+        "nonmanifold_edges": 0,
+        "winding_conflicts": 0
+      }
+    },
+    "per_part_increases": {}
+  },
+  "region_check": {
+    "status": "pass",
+    "method": "bounds_and_ordered_corners",
+    "protected_tolerance_mm": 2.0,
+    "direction_deadband_mm": 0.5,
+    "anchor_tolerance_mm": 5.0,
+    "edits": {
+      "Vehicle_Length": {
+        "direction": "positive",
+        "main_parts": [
+          "*"
+        ],
+        "transition_parts": [],
+        "allowed_axes": "x",
+        "protected_axes": {
+          "Tiresfront": "x"
+        },
+        "checks": [
+          {
+            "kind": "main_direction",
+            "part": "Tiresrear",
+            "feature": "x_center",
+            "delta_mm": 35.09046999999964,
+            "status": "pass"
+          },
+          {
+            "kind": "main_direction",
+            "part": "BodyRear",
+            "feature": "x_max",
+            "delta_mm": 49.99366500000042,
+            "status": "pass"
+          },
+          {
+            "kind": "anchor",
+            "part": "Tiresrear",
+            "feature": "x_span",
+            "delta_mm": 4.547473508864641e-13,
+            "status": "pass"
+          }
+        ]
+      }
+    },
+    "unexpected_motion": {},
+    "unverified_protected_parts": [],
+    "missing_protected_parts": [],
+    "part_changes": [
+      {
+        "part": "BodyA-Pillar",
+        "feature_deltas_mm": {
+          "x_center": 0.7577630000000681,
+          "x_max": 1.5155260000001363,
+          "x_min": 0.0,
+          "x_span": 1.5155260000001363,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          1.5155260000001363,
+          0.0,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "BodyDoorhandles",
+        "feature_deltas_mm": {
+          "x_center": 13.969824499999959,
+          "x_max": 27.55694500000027,
+          "x_min": 0.38270399999987603,
+          "x_span": 27.174241000000393,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          27.55694500000027,
+          0.0,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "BodyFasciafront1",
+        "feature_deltas_mm": {
+          "x_center": 0.0,
+          "x_max": 0.0,
+          "x_min": 0.0,
+          "x_span": 0.0,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          0.0,
+          4.813150000000003e-07,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "BodyFasciafront2",
+        "feature_deltas_mm": {
+          "support_xy_-1_max": 0.0,
+          "support_xy_-1_min": 0.0,
+          "support_xy_-2_max": 0.0,
+          "support_xy_-2_min": 0.0,
+          "support_xy_1_max": 0.0,
+          "support_xy_1_min": 0.0,
+          "support_xy_2_max": 0.0,
+          "support_xy_2_min": 0.0,
+          "support_xz_-1_max": 0.0,
+          "support_xz_-1_min": 0.0,
+          "support_xz_-2_max": 0.0,
+          "support_xz_-2_min": 0.0,
+          "support_xz_1_max": 0.0,
+          "support_xz_1_min": 0.0,
+          "support_xz_2_max": 0.0,
+          "support_xz_2_min": 0.0,
+          "support_yz_-1_max": 0.0,
+          "support_yz_-1_min": 0.0,
+          "support_yz_-2_max": 0.0,
+          "support_yz_-2_min": 0.0,
+          "support_yz_1_max": 0.0,
+          "support_yz_1_min": 0.0,
+          "support_yz_2_max": 0.0,
+          "support_yz_2_min": 0.0,
+          "x_center": 0.0,
+          "x_max": 0.0,
+          "x_min": 0.0,
+          "x_span": 0.0,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          0.0,
+          0.0,
+          3.999999999976245e-07
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "BodyFender",
+        "feature_deltas_mm": {
+          "x_center": 0.0,
+          "x_max": 0.0,
+          "x_min": 0.0,
+          "x_span": 0.0,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          2.0000000000575113e-07,
+          0.0,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "BodyHeadlamps",
+        "feature_deltas_mm": {
+          "x_center": 0.0,
+          "x_max": 0.0,
+          "x_min": 0.0,
+          "x_span": 0.0,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "BodyHood",
+        "feature_deltas_mm": {
+          "front_band_z": 0.0,
+          "landmark_1_-1_-1_max_support": 2.842170943040401e-14,
+          "landmark_1_-1_-1_max_x": 0.0,
+          "landmark_1_-1_-1_max_y": -4.9956300000000006e-14,
+          "landmark_1_-1_-1_max_z": 0.0,
+          "landmark_1_-1_-1_min_support": 0.0,
+          "landmark_1_-1_-1_min_x": 0.0,
+          "landmark_1_-1_-1_min_y": 0.0,
+          "landmark_1_-1_-1_min_z": 0.0,
+          "landmark_1_-1_1_max_support": 0.0,
+          "landmark_1_-1_1_max_x": 0.0,
+          "landmark_1_-1_1_max_y": -4.9956300000000006e-14,
+          "landmark_1_-1_1_max_z": 0.0,
+          "landmark_1_-1_1_min_support": 0.0,
+          "landmark_1_-1_1_min_x": 0.0,
+          "landmark_1_-1_1_min_y": 0.0,
+          "landmark_1_-1_1_min_z": 0.0,
+          "landmark_1_1_-1_max_support": 0.0,
+          "landmark_1_1_-1_max_x": 0.0,
+          "landmark_1_1_-1_max_y": 0.0,
+          "landmark_1_1_-1_max_z": 0.0,
+          "landmark_1_1_-1_min_support": -5.6814542404026724e-08,
+          "landmark_1_1_-1_min_x": 0.0,
+          "landmark_1_1_-1_min_y": -9.840540000000001e-08,
+          "landmark_1_1_-1_min_z": 0.0,
+          "landmark_1_1_1_max_support": 0.0,
+          "landmark_1_1_1_max_x": 0.0,
+          "landmark_1_1_1_max_y": 0.0,
+          "landmark_1_1_1_max_z": 0.0,
+          "landmark_1_1_1_min_support": -5.68143789791975e-08,
+          "landmark_1_1_1_min_x": 0.0,
+          "landmark_1_1_1_min_y": -9.840540000000001e-08,
+          "landmark_1_1_1_min_z": 0.0,
+          "landmark_1_2_3_max_support": 0.0,
+          "landmark_1_2_3_max_x": 0.0,
+          "landmark_1_2_3_max_y": 0.0,
+          "landmark_1_2_3_max_z": 0.0,
+          "landmark_1_2_3_min_support": -5.2599887112592114e-08,
+          "landmark_1_2_3_min_x": 0.0,
+          "landmark_1_2_3_min_y": -9.840540000000001e-08,
+          "landmark_1_2_3_min_z": 0.0,
+          "landmark_2_-1_3_max_support": 0.0,
+          "landmark_2_-1_3_max_x": 0.0,
+          "landmark_2_-1_3_max_y": -4.9956300000000006e-14,
+          "landmark_2_-1_3_max_z": 0.0,
+          "landmark_2_-1_3_min_support": 0.0,
+          "landmark_2_-1_3_min_x": 0.0,
+          "landmark_2_-1_3_min_y": 0.0,
+          "landmark_2_-1_3_min_z": 0.0,
+          "rear_band_z": 0.0,
+          "support_xy_-1_max": 0.0,
+          "support_xy_-1_min": 0.0,
+          "support_xy_-2_max": 5.684341886080802e-14,
+          "support_xy_-2_min": 0.0,
+          "support_xy_1_max": 0.0,
+          "support_xy_1_min": -6.958310905247345e-08,
+          "support_xy_2_max": 0.0,
+          "support_xy_2_min": -8.801646345091285e-08,
+          "support_xz_-1_max": 0.0,
+          "support_xz_-1_min": 0.0,
+          "support_xz_-2_max": 0.0,
+          "support_xz_-2_min": 0.0,
+          "support_xz_1_max": 0.0,
+          "support_xz_1_min": 0.0,
+          "support_xz_2_max": 0.0,
+          "support_xz_2_min": 0.0,
+          "support_yz_-1_max": 0.0,
+          "support_yz_-1_min": 0.0,
+          "support_yz_-2_max": 0.0,
+          "support_yz_-2_min": 0.0,
+          "support_yz_1_max": 0.0,
+          "support_yz_1_min": -6.958310905247345e-08,
+          "support_yz_2_max": 0.0,
+          "support_yz_2_min": -4.400828856887529e-08,
+          "x_center": 0.0,
+          "x_max": 0.0,
+          "x_min": 0.0,
+          "x_span": 0.0,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          0.0,
+          2.857460000000002e-07,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "BodyRear",
+        "feature_deltas_mm": {
+          "landmark_1_-1_-1_max_support": 28.839209443836808,
+          "landmark_1_-1_-1_max_x": 49.95097600000054,
+          "landmark_1_-1_-1_max_y": -6.84527e-09,
+          "landmark_1_-1_-1_max_z": 0.0,
+          "landmark_1_-1_-1_min_support": 15.318050650742407,
+          "landmark_1_-1_-1_min_x": 26.531641999999465,
+          "landmark_1_-1_-1_min_y": 0.0,
+          "landmark_1_-1_-1_min_z": 0.0,
+          "landmark_1_-1_1_max_support": 28.75190368687845,
+          "landmark_1_-1_1_max_x": 49.79975800000011,
+          "landmark_1_-1_1_max_y": 0.0,
+          "landmark_1_-1_1_max_z": 0.0,
+          "landmark_1_-1_1_min_support": 13.105058408685068,
+          "landmark_1_-1_1_min_x": 22.698627000000215,
+          "landmark_1_-1_1_min_y": 0.0,
+          "landmark_1_-1_1_min_z": 0.0,
+          "landmark_1_1_-1_max_support": 28.302334311316372,
+          "landmark_1_1_-1_max_x": 52.38088099999959,
+          "landmark_1_1_-1_max_y": -1.7700000000000955,
+          "landmark_1_1_-1_max_z": 1.5898000000000039,
+          "landmark_1_1_-1_min_support": 15.22400317864276,
+          "landmark_1_1_-1_min_x": 19.3507469999995,
+          "landmark_1_1_-1_min_y": -0.08600000000001273,
+          "landmark_1_1_-1_min_z": -7.103999999999985,
+          "landmark_1_1_1_max_support": 28.12738794214738,
+          "landmark_1_1_1_max_x": 48.71806499999957,
+          "landmark_1_1_1_max_y": 0.0,
+          "landmark_1_1_1_max_z": 0.0,
+          "landmark_1_1_1_min_support": 13.09094219460303,
+          "landmark_1_1_1_min_x": 22.674176999999872,
+          "landmark_1_1_1_min_y": 0.0,
+          "landmark_1_1_1_min_z": 0.0,
+          "landmark_1_2_3_max_support": 13.01189231598164,
+          "landmark_1_2_3_max_x": 48.6860429999997,
+          "landmark_1_2_3_max_y": 0.0,
+          "landmark_1_2_3_max_z": 0.0,
+          "landmark_1_2_3_min_support": 6.059928704362051,
+          "landmark_1_2_3_min_x": 22.674176999999872,
+          "landmark_1_2_3_min_y": 0.0,
+          "landmark_1_2_3_min_z": 0.0,
+          "landmark_2_-1_3_max_support": 26.619090340035655,
+          "landmark_2_-1_3_max_x": 49.79975800000011,
+          "landmark_2_-1_3_max_y": 0.0,
+          "landmark_2_-1_3_max_z": 0.0,
+          "landmark_2_-1_3_min_support": 12.12727925341187,
+          "landmark_2_-1_3_min_x": 22.688061999999718,
+          "landmark_2_-1_3_min_y": 0.0,
+          "landmark_2_-1_3_min_z": 0.0,
+          "support_xy_-1_max": 35.35085953868611,
+          "support_xy_-1_min": 16.23229094301678,
+          "support_xy_-2_max": 22.357846677904263,
+          "support_xy_-2_min": 10.395916955079372,
+          "support_xy_1_max": 34.95790827874771,
+          "support_xy_1_min": 16.033064314523926,
+          "support_xy_2_max": 21.99067224019791,
+          "support_xy_2_min": 22.250912403886105,
+          "support_xz_-1_max": 35.32067385648679,
+          "support_xz_-1_min": 18.70633099827387,
+          "support_xz_-2_max": 22.337866067850655,
+          "support_xz_-2_min": 13.232127241982312,
+          "support_xz_1_max": 35.2137465832493,
+          "support_xz_1_min": 16.033064314523926,
+          "support_xz_2_max": 22.271128830208454,
+          "support_xz_2_min": 10.140200221172336,
+          "support_yz_-1_max": 0.0,
+          "support_yz_-1_min": 0.0,
+          "support_yz_-2_max": 0.0,
+          "support_yz_-2_min": 0.0,
+          "support_yz_1_max": 0.0,
+          "support_yz_1_min": -1.0730981614415214e-07,
+          "support_yz_2_max": 0.0,
+          "support_yz_2_min": -6.786868311792205e-08,
+          "x_center": 36.33392100000037,
+          "x_max": 49.99366500000042,
+          "x_min": 22.674176999999872,
+          "x_span": 27.319488000000547,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          49.99366500000042,
+          4.690399999999999e-07,
+          2.0000000000054696e-07
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "BodyRearAccess",
+        "feature_deltas_mm": {
+          "x_center": 49.899879000000055,
+          "x_max": 50.000000000000455,
+          "x_min": 49.79975800000011,
+          "x_span": 0.20024200000034398,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          50.000000000000455,
+          4.6129999999999845e-07,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "BodyRocker",
+        "feature_deltas_mm": {
+          "x_center": 11.38735399999996,
+          "x_max": 22.77470799999992,
+          "x_min": 0.0,
+          "x_span": 22.77470799999992,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          22.77470799999992,
+          0.0,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "BodyRoof",
+        "feature_deltas_mm": {
+          "support_xy_-1_max": 1.0926928161466094,
+          "support_xy_-1_min": 0.0,
+          "support_xy_-2_max": 0.6910796164313524,
+          "support_xy_-2_min": 0.0,
+          "support_xy_1_max": 1.0715588085979562,
+          "support_xy_1_min": -6.934897101018578e-12,
+          "support_xy_2_max": 0.6777132963973145,
+          "support_xy_2_min": -8.753886504564434e-12,
+          "support_xz_-1_max": 1.0715588085981835,
+          "support_xz_-1_min": 0.0,
+          "support_xz_-2_max": 0.6777132963973145,
+          "support_xz_-2_min": 0.0,
+          "support_xz_1_max": 1.0926928160743046,
+          "support_xz_1_min": 0.0,
+          "support_xz_2_max": 0.6910796163397208,
+          "support_xz_2_min": 0.0,
+          "support_yz_-1_max": 0.0,
+          "support_yz_-1_min": -7.241851562866941e-11,
+          "support_yz_-2_max": 0.0,
+          "support_yz_-2_min": -4.5702108764089644e-11,
+          "support_yz_1_max": 0.0,
+          "support_yz_1_min": -6.934897101018578e-12,
+          "support_yz_2_max": 0.0,
+          "support_yz_2_min": -4.433786671143025e-12,
+          "x_center": 0.7726505000000543,
+          "x_max": 1.5453009999998812,
+          "x_min": 0.0,
+          "x_span": 1.5453009999998812,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          1.5453009999998812,
+          2.41437e-10,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "BodySide",
+        "feature_deltas_mm": {
+          "support_xy_-1_max": 29.066795209502743,
+          "support_xy_-1_min": 0.0,
+          "support_xy_-2_max": 18.383455428740035,
+          "support_xy_-2_min": 0.0,
+          "support_xy_1_max": 29.056012538196228,
+          "support_xy_1_min": 0.0,
+          "support_xy_2_max": 17.53804508387475,
+          "support_xy_2_min": 0.0,
+          "support_xz_-1_max": 27.702003461386994,
+          "support_xz_-1_min": 0.0,
+          "support_xz_-2_max": 10.185159051141682,
+          "support_xz_-2_min": 0.0,
+          "support_xz_1_max": 29.066795209503198,
+          "support_xz_1_min": 0.0,
+          "support_xz_2_max": 18.383455428739808,
+          "support_xz_2_min": 0.0,
+          "support_yz_-1_max": 0.0,
+          "support_yz_-1_min": 0.0,
+          "support_yz_-2_max": 0.0,
+          "support_yz_-2_min": 0.0,
+          "support_yz_1_max": 0.0,
+          "support_yz_1_min": 0.0,
+          "support_yz_2_max": 0.0,
+          "support_yz_2_min": 0.0,
+          "x_center": 20.553328000000192,
+          "x_max": 41.106656000000385,
+          "x_min": 0.0,
+          "x_span": 41.106656000000385,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          41.106656000000385,
+          0.0,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "BodyWindowfront",
+        "feature_deltas_mm": {
+          "landmark_1_-1_-1_max_support": 3.7417180465126876e-11,
+          "landmark_1_-1_-1_max_x": 0.0,
+          "landmark_1_-1_-1_max_y": -6.48322e-11,
+          "landmark_1_-1_-1_max_z": 0.0,
+          "landmark_1_-1_-1_min_support": 0.0,
+          "landmark_1_-1_-1_min_x": 0.0,
+          "landmark_1_-1_-1_min_y": 0.0,
+          "landmark_1_-1_-1_min_z": 0.0,
+          "landmark_1_-1_1_max_support": 3.7061909097246826e-11,
+          "landmark_1_-1_1_max_x": 0.0,
+          "landmark_1_-1_1_max_y": -6.48322e-11,
+          "landmark_1_-1_1_max_z": 0.0,
+          "landmark_1_-1_1_min_support": 0.0,
+          "landmark_1_-1_1_min_x": 0.0,
+          "landmark_1_-1_1_min_y": 0.0,
+          "landmark_1_-1_1_min_z": 0.0,
+          "landmark_1_1_-1_max_support": 0.0,
+          "landmark_1_1_-1_max_x": 0.0,
+          "landmark_1_1_-1_max_y": 0.0,
+          "landmark_1_1_-1_max_z": 0.0,
+          "landmark_1_1_-1_min_support": -2.6252564566675574e-09,
+          "landmark_1_1_-1_min_x": 0.0,
+          "landmark_1_1_-1_min_y": -4.5470499999999995e-09,
+          "landmark_1_1_-1_min_z": 0.0,
+          "landmark_1_1_1_max_support": 0.0,
+          "landmark_1_1_1_max_x": 0.0,
+          "landmark_1_1_1_max_y": 0.0,
+          "landmark_1_1_1_max_z": 0.0,
+          "landmark_1_1_1_min_support": -2.6252564566675574e-09,
+          "landmark_1_1_1_min_x": 0.0,
+          "landmark_1_1_1_min_y": -4.5470499999999995e-09,
+          "landmark_1_1_1_min_z": 0.0,
+          "landmark_1_2_3_max_support": 0.0,
+          "landmark_1_2_3_max_x": 0.0,
+          "landmark_1_2_3_max_y": 0.0,
+          "landmark_1_2_3_max_z": 0.0,
+          "landmark_1_2_3_min_support": -2.430510903650429e-09,
+          "landmark_1_2_3_min_x": 0.0,
+          "landmark_1_2_3_min_y": -4.5470499999999995e-09,
+          "landmark_1_2_3_min_z": 0.0,
+          "landmark_2_-1_3_max_support": 1.7280399333685637e-11,
+          "landmark_2_-1_3_max_x": 0.0,
+          "landmark_2_-1_3_max_y": -6.48322e-11,
+          "landmark_2_-1_3_max_z": 0.0,
+          "landmark_2_-1_3_min_support": 0.0,
+          "landmark_2_-1_3_min_x": 0.0,
+          "landmark_2_-1_3_min_y": 0.0,
+          "landmark_2_-1_3_min_z": 0.0,
+          "lower_band_x": 0.0,
+          "support_xy_-1_max": 4.581579560181126e-11,
+          "support_xy_-1_min": 0.0,
+          "support_xy_-2_max": 5.7980287238024175e-11,
+          "support_xy_-2_min": 0.0,
+          "support_xy_1_max": 0.0,
+          "support_xy_1_min": -3.2152911444427446e-09,
+          "support_xy_2_max": 0.0,
+          "support_xy_2_min": -4.0670045109436614e-09,
+          "support_xz_-1_max": 0.0,
+          "support_xz_-1_min": 0.0,
+          "support_xz_-2_max": 0.0,
+          "support_xz_-2_min": 0.0,
+          "support_xz_1_max": 0.0,
+          "support_xz_1_min": 0.0,
+          "support_xz_2_max": 0.0,
+          "support_xz_2_min": 0.0,
+          "support_yz_-1_max": 0.0,
+          "support_yz_-1_min": -4.5929482439532876e-11,
+          "support_yz_-2_max": 0.0,
+          "support_yz_-2_min": -2.8990143619012088e-11,
+          "support_yz_1_max": 0.0,
+          "support_yz_1_min": -3.2152343010238837e-09,
+          "support_yz_2_max": 0.0,
+          "support_yz_2_min": -2.033516466326546e-09,
+          "upper_band_x": 0.0,
+          "x_center": 0.0,
+          "x_max": 0.0,
+          "x_min": 0.0,
+          "x_span": 0.0,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          0.0,
+          4.83259e-07,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "BodyWindowfrontframe",
+        "feature_deltas_mm": {
+          "x_center": 0.0,
+          "x_max": 0.0,
+          "x_min": 0.0,
+          "x_span": 0.0,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          0.0,
+          4.98199999999998e-07,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "BodyWindowSide",
+        "feature_deltas_mm": {
+          "landmark_1_-1_-1_max_support": 0.8216739334555001,
+          "landmark_1_-1_-1_max_x": 1.423180999999886,
+          "landmark_1_-1_-1_max_y": 0.0,
+          "landmark_1_-1_-1_max_z": 0.0,
+          "landmark_1_-1_-1_min_support": 0.0,
+          "landmark_1_-1_-1_min_x": 0.0,
+          "landmark_1_-1_-1_min_y": 0.0,
+          "landmark_1_-1_-1_min_z": 0.0,
+          "landmark_1_-1_1_max_support": 0.8668417770650194,
+          "landmark_1_-1_1_max_x": 1.501414000000068,
+          "landmark_1_-1_1_max_y": 0.0,
+          "landmark_1_-1_1_max_z": 0.0,
+          "landmark_1_-1_1_min_support": 0.0,
+          "landmark_1_-1_1_min_x": 0.0,
+          "landmark_1_-1_1_min_y": 0.0,
+          "landmark_1_-1_1_min_z": 0.0,
+          "landmark_1_1_-1_max_support": 0.8216739334557133,
+          "landmark_1_1_-1_max_x": 1.423180999999886,
+          "landmark_1_1_-1_max_y": 0.0,
+          "landmark_1_1_-1_max_z": 0.0,
+          "landmark_1_1_-1_min_support": 0.0,
+          "landmark_1_1_-1_min_x": 0.0,
+          "landmark_1_1_-1_min_y": 0.0,
+          "landmark_1_1_-1_min_z": 0.0,
+          "landmark_1_1_1_max_support": 0.866841777064792,
+          "landmark_1_1_1_max_x": 1.501414000000068,
+          "landmark_1_1_1_max_y": 0.0,
+          "landmark_1_1_1_max_z": 0.0,
+          "landmark_1_1_1_min_support": 0.0,
+          "landmark_1_1_1_min_x": 0.0,
+          "landmark_1_1_1_min_y": 0.0,
+          "landmark_1_1_1_min_z": 0.0,
+          "landmark_1_2_3_max_support": 0.40126977026443456,
+          "landmark_1_2_3_max_x": 1.501414000000068,
+          "landmark_1_2_3_max_y": 0.0,
+          "landmark_1_2_3_max_z": 0.0,
+          "landmark_1_2_3_min_support": 0.0,
+          "landmark_1_2_3_min_x": 0.0,
+          "landmark_1_2_3_min_y": 0.0,
+          "landmark_1_2_3_min_z": 0.0,
+          "landmark_2_-1_3_max_support": 0.8025395405295512,
+          "landmark_2_-1_3_max_x": 1.501414000000068,
+          "landmark_2_-1_3_max_y": 0.0,
+          "landmark_2_-1_3_max_z": 0.0,
+          "landmark_2_-1_3_min_support": 0.0,
+          "landmark_2_-1_3_min_x": 0.0,
+          "landmark_2_-1_3_min_y": 0.0,
+          "landmark_2_-1_3_min_z": 0.0,
+          "x_center": 0.7507069999999203,
+          "x_max": 1.501414000000068,
+          "x_min": 0.0,
+          "x_span": 1.501414000000068,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          1.501414000000068,
+          0.0,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "BodyWindowsideframe",
+        "feature_deltas_mm": {
+          "x_center": 0.7535255000000234,
+          "x_max": 1.5070510000000468,
+          "x_min": 0.0,
+          "x_span": 1.5070510000000468,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          1.5070510000000468,
+          0.0,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "BrakeDiscfront",
+        "feature_deltas_mm": {
+          "x_center": 0.0,
+          "x_max": 0.0,
+          "x_min": 0.0,
+          "x_span": 0.0,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "BrakeDiscrear",
+        "feature_deltas_mm": {
+          "x_center": 35.090470000000096,
+          "x_max": 35.090470000000096,
+          "x_min": 35.090470000000096,
+          "x_span": 0.0,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          35.090470000000096,
+          0.0,
+          5.000000000005e-07
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "ClosedGrillLowerInsert",
+        "feature_deltas_mm": {
+          "x_center": 0.0,
+          "x_max": 0.0,
+          "x_min": 0.0,
+          "x_span": 0.0,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          0.0,
+          4.896080000000002e-07,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "ClosedGrillUpperInsert",
+        "feature_deltas_mm": {
+          "x_center": 0.0,
+          "x_max": 0.0,
+          "x_min": 0.0,
+          "x_span": 0.0,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          0.0,
+          5.000000000005e-07,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "EngineUndershield",
+        "feature_deltas_mm": {
+          "front_band_lowest_z": 0.0,
+          "support_xy_-1_max": 0.0,
+          "support_xy_-1_min": 0.0,
+          "support_xy_-2_max": 0.0,
+          "support_xy_-2_min": 0.0,
+          "support_xy_1_max": 0.0,
+          "support_xy_1_min": 2.202637006121222e-07,
+          "support_xy_2_max": 0.0,
+          "support_xy_2_min": 2.786140953503491e-07,
+          "support_xz_-1_max": 0.0,
+          "support_xz_-1_min": 0.0,
+          "support_xz_-2_max": 0.0,
+          "support_xz_-2_min": 0.0,
+          "support_xz_1_max": 0.0,
+          "support_xz_1_min": 0.0,
+          "support_xz_2_max": 0.0,
+          "support_xz_2_min": 0.0,
+          "support_yz_-1_max": 0.0,
+          "support_yz_-1_min": 2.2026375745554105e-07,
+          "support_yz_-2_max": 0.0,
+          "support_yz_-2_min": 1.3930703346431983e-07,
+          "support_yz_1_max": 0.0,
+          "support_yz_1_min": 0.0,
+          "support_yz_2_max": 0.0,
+          "support_yz_2_min": 0.0,
+          "x_center": 0.0,
+          "x_max": 0.0,
+          "x_min": 0.0,
+          "x_span": 0.0,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          0.0,
+          3.1149999999999863e-07,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "ExhaustSystem1",
+        "feature_deltas_mm": {
+          "x_center": 0.0,
+          "x_max": 0.0,
+          "x_min": 0.0,
+          "x_span": 0.0,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          0.0,
+          0.0,
+          4.999999999866223e-07
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "ExhaustSystem2",
+        "feature_deltas_mm": {
+          "x_center": 22.832296999999926,
+          "x_max": 45.66459399999985,
+          "x_min": 0.0,
+          "x_span": 45.66459399999985,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          45.66459399999985,
+          5.000000000005e-07,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "ExhaustSystem3",
+        "feature_deltas_mm": {
+          "support_xy_-1_max": 35.320765780367765,
+          "support_xy_-1_min": 34.62733656565024,
+          "support_xy_-2_max": 22.33726009342854,
+          "support_xy_-2_min": 21.901307336263926,
+          "support_xy_1_max": 35.20601224927623,
+          "support_xy_1_min": 34.655499214531574,
+          "support_xy_2_max": 22.25632561298289,
+          "support_xy_2_min": 21.919265645404266,
+          "support_xz_-1_max": 35.2815298392934,
+          "support_xz_-1_min": 34.63687048638076,
+          "support_xz_-2_max": 22.30721449522889,
+          "support_xz_-2_min": 21.906280351445503,
+          "support_xz_1_max": 35.32071981842728,
+          "support_xz_1_min": 34.63014307246431,
+          "support_xz_2_max": 22.33808251923074,
+          "support_xz_2_min": 21.90227868419288,
+          "support_yz_-1_max": 0.0,
+          "support_yz_-1_min": 0.0,
+          "support_yz_-2_max": 0.0,
+          "support_yz_-2_min": 0.0,
+          "support_yz_1_max": 0.0,
+          "support_yz_1_min": 0.0,
+          "support_yz_2_max": 0.0,
+          "support_yz_2_min": 0.0,
+          "x_center": 49.46301549999998,
+          "x_max": 49.956055000000106,
+          "x_min": 48.969976000000315,
+          "x_span": 0.9860789999997905,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          49.956055000000106,
+          0.0,
+          4.0000000000456337e-07
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "Mirrors1",
+        "feature_deltas_mm": {
+          "x_center": 0.0,
+          "x_max": 0.0,
+          "x_min": 0.0,
+          "x_span": 0.0,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "Mirrors2",
+        "feature_deltas_mm": {
+          "x_center": 0.0,
+          "x_max": 0.0,
+          "x_min": 0.0,
+          "x_span": 0.0,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "NotchbackBodyside",
+        "feature_deltas_mm": {
+          "landmark_1_-1_-1_max_support": 23.732938907085554,
+          "landmark_1_-1_-1_max_x": 41.106656000000385,
+          "landmark_1_-1_-1_max_y": 0.0,
+          "landmark_1_-1_-1_max_z": 0.0,
+          "landmark_1_-1_-1_min_support": 0.8181873151799266,
+          "landmark_1_-1_-1_min_x": 1.4171420000000126,
+          "landmark_1_-1_-1_min_y": 0.0,
+          "landmark_1_-1_-1_min_z": 0.0,
+          "landmark_1_-1_1_max_support": 24.00898623659282,
+          "landmark_1_-1_1_max_x": 41.58478400000058,
+          "landmark_1_-1_1_max_y": 0.0,
+          "landmark_1_-1_1_max_z": 0.0,
+          "landmark_1_-1_1_min_support": 0.8064457427552725,
+          "landmark_1_-1_1_min_x": 1.3968049999998584,
+          "landmark_1_-1_1_min_y": 0.0,
+          "landmark_1_-1_1_min_z": 0.0,
+          "landmark_1_1_-1_max_support": 23.732938907085554,
+          "landmark_1_1_-1_max_x": 41.106656000000385,
+          "landmark_1_1_-1_max_y": 0.0,
+          "landmark_1_1_-1_max_z": 0.0,
+          "landmark_1_1_-1_min_support": 0.8181873151801256,
+          "landmark_1_1_-1_min_x": 1.4171420000000126,
+          "landmark_1_1_-1_min_y": 0.0,
+          "landmark_1_1_-1_min_z": 0.0,
+          "landmark_1_1_1_max_support": 24.00898623659259,
+          "landmark_1_1_1_max_x": 41.58478400000058,
+          "landmark_1_1_1_max_y": 0.0,
+          "landmark_1_1_1_max_z": 0.0,
+          "landmark_1_1_1_min_support": 0.8064457427551588,
+          "landmark_1_1_1_min_x": 1.3968049999998584,
+          "landmark_1_1_1_min_y": 0.0,
+          "landmark_1_1_1_min_z": 0.0,
+          "landmark_1_2_3_max_support": 11.11400101649997,
+          "landmark_1_2_3_max_x": 41.58478400000058,
+          "landmark_1_2_3_max_y": 0.0,
+          "landmark_1_2_3_max_z": 0.0,
+          "landmark_1_2_3_min_support": 0.3733118390096024,
+          "landmark_1_2_3_min_x": 1.3968049999998584,
+          "landmark_1_2_3_min_y": 0.0,
+          "landmark_1_2_3_min_z": 0.0,
+          "landmark_2_-1_3_max_support": 22.22800203299994,
+          "landmark_2_-1_3_max_x": 41.58478400000058,
+          "landmark_2_-1_3_max_y": 0.0,
+          "landmark_2_-1_3_max_z": 0.0,
+          "landmark_2_-1_3_min_support": 0.7466236780187501,
+          "landmark_2_-1_3_min_x": 1.3968049999998584,
+          "landmark_2_-1_3_min_y": 0.0,
+          "landmark_2_-1_3_min_z": 0.0,
+          "x_center": 21.490794499999993,
+          "x_max": 41.58478400000058,
+          "x_min": 1.3968049999998584,
+          "x_span": 40.18797900000072,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          41.58478400000058,
+          0.0,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "NotchbackB-Pillar",
+        "feature_deltas_mm": {
+          "landmark_1_-1_-1_max_support": 3.7363303499645895,
+          "landmark_1_-1_-1_max_x": 6.47151400000007,
+          "landmark_1_-1_-1_max_y": 0.0,
+          "landmark_1_-1_-1_max_z": 0.0,
+          "landmark_1_-1_-1_min_support": 3.046737414941518,
+          "landmark_1_-1_-1_min_x": 5.2771040000000085,
+          "landmark_1_-1_-1_min_y": 0.0,
+          "landmark_1_-1_-1_min_z": 0.0,
+          "landmark_1_-1_1_max_support": 4.556657325241986,
+          "landmark_1_-1_1_max_x": 7.892362000000048,
+          "landmark_1_-1_1_max_y": 0.0,
+          "landmark_1_-1_1_max_z": 0.0,
+          "landmark_1_-1_1_min_support": 1.6889267839122795,
+          "landmark_1_-1_1_min_x": 2.9253069999999752,
+          "landmark_1_-1_1_min_y": 0.0,
+          "landmark_1_-1_1_min_z": 0.0,
+          "landmark_1_1_-1_max_support": 3.737063584806492,
+          "landmark_1_1_-1_max_x": 6.47278399999982,
+          "landmark_1_1_-1_max_y": 0.0,
+          "landmark_1_1_-1_max_z": 0.0,
+          "landmark_1_1_-1_min_support": 3.0467374149418447,
+          "landmark_1_1_-1_min_x": 5.2771040000000085,
+          "landmark_1_1_-1_min_y": 0.0,
+          "landmark_1_1_-1_min_z": 0.0,
+          "landmark_1_1_1_max_support": 4.556657325241758,
+          "landmark_1_1_1_max_x": 7.892362000000048,
+          "landmark_1_1_1_max_y": 0.0,
+          "landmark_1_1_1_max_z": 0.0,
+          "landmark_1_1_1_min_support": 1.6886635121898053,
+          "landmark_1_1_1_min_x": 2.9248509999999897,
+          "landmark_1_1_1_min_y": 0.0,
+          "landmark_1_1_1_min_z": 0.0,
+          "landmark_1_2_3_max_support": 2.0824389286799487,
+          "landmark_1_2_3_max_x": 7.791773000000148,
+          "landmark_1_2_3_max_y": 0.0,
+          "landmark_1_2_3_max_z": 0.0,
+          "landmark_1_2_3_min_support": 0.7817805580862114,
+          "landmark_1_2_3_min_x": 2.9251549999999042,
+          "landmark_1_2_3_min_y": 0.0,
+          "landmark_1_2_3_min_z": 0.0,
+          "landmark_2_-1_3_max_support": 4.218644939484875,
+          "landmark_2_-1_3_max_x": 7.892362000000048,
+          "landmark_2_-1_3_max_y": 0.0,
+          "landmark_2_-1_3_max_z": 0.0,
+          "landmark_2_-1_3_min_support": 1.5636423635903611,
+          "landmark_2_-1_3_min_x": 2.9253069999999752,
+          "landmark_2_-1_3_min_y": 0.0,
+          "landmark_2_-1_3_min_z": 0.0,
+          "x_center": 5.408074499999657,
+          "x_max": 7.892362000000048,
+          "x_min": 2.92378699999972,
+          "x_span": 4.968575000000328,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          7.892362000000048,
+          0.0,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "NotchbackC-Pillar",
+        "feature_deltas_mm": {
+          "support_xy_-1_max": 34.871184460463155,
+          "support_xy_-1_min": 1.065645981694047,
+          "support_xy_-2_max": 22.054473520586498,
+          "support_xy_-2_min": 0.6739736963118332,
+          "support_xy_1_max": 34.39178303338076,
+          "support_xy_1_min": 1.0715588085979562,
+          "support_xy_2_max": 21.751273435963412,
+          "support_xy_2_min": 0.6777132963973145,
+          "support_xz_-1_max": 34.39178303338076,
+          "support_xz_-1_min": 1.0716387116646615,
+          "support_xz_-2_max": 21.75127343596364,
+          "support_xz_-2_min": 0.6777638315336958,
+          "support_xz_1_max": 34.871184460463155,
+          "support_xz_1_min": 1.0656459816941606,
+          "support_xz_2_max": 22.054473520586725,
+          "support_xz_2_min": 0.6739736963115774,
+          "support_yz_-1_max": 0.0,
+          "support_yz_-1_min": 0.0,
+          "support_yz_-2_max": 0.0,
+          "support_yz_-2_min": 0.0,
+          "support_yz_1_max": 0.0,
+          "support_yz_1_min": 0.0,
+          "support_yz_2_max": 0.0,
+          "support_yz_2_min": 0.0,
+          "x_center": 25.411176500000238,
+          "x_max": 49.31530200000043,
+          "x_min": 1.5070510000000468,
+          "x_span": 47.80825100000061,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          49.31530200000043,
+          0.0,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "NotchbackRoof",
+        "feature_deltas_mm": {
+          "landmark_1_-1_-1_max_support": 18.655099988752,
+          "landmark_1_-1_-1_max_x": 32.31158099999993,
+          "landmark_1_-1_-1_max_y": -7.96158e-10,
+          "landmark_1_-1_-1_max_z": 0.0,
+          "landmark_1_-1_-1_min_support": 0.874924103483373,
+          "landmark_1_-1_-1_min_x": 1.5154129999998531,
+          "landmark_1_-1_-1_min_y": 0.0,
+          "landmark_1_-1_-1_min_z": 0.0,
+          "landmark_1_-1_1_max_support": 18.655099988752227,
+          "landmark_1_-1_1_max_x": 32.31158099999993,
+          "landmark_1_-1_1_max_y": -7.96158e-10,
+          "landmark_1_-1_1_max_z": 0.0,
+          "landmark_1_-1_1_min_support": 0.8749241034831812,
+          "landmark_1_-1_1_min_x": 1.5154129999998531,
+          "landmark_1_-1_1_min_y": 0.0,
+          "landmark_1_-1_1_min_z": 0.0,
+          "landmark_1_1_-1_max_support": 17.63390939026226,
+          "landmark_1_1_-1_max_x": 30.542827000000216,
+          "landmark_1_1_-1_max_y": 0.0,
+          "landmark_1_1_-1_max_z": 0.0,
+          "landmark_1_1_-1_min_support": 0.8921799482698134,
+          "landmark_1_1_-1_min_x": 1.5453009999998812,
+          "landmark_1_1_-1_min_y": -1.0243e-10,
+          "landmark_1_1_-1_min_z": 0.0,
+          "landmark_1_1_1_max_support": 17.633909390262033,
+          "landmark_1_1_1_max_x": 30.542827000000216,
+          "landmark_1_1_1_max_y": 0.0,
+          "landmark_1_1_1_max_z": 0.0,
+          "landmark_1_1_1_min_support": 0.892179948269586,
+          "landmark_1_1_1_min_x": 1.5453009999998812,
+          "landmark_1_1_1_min_y": -1.0243e-10,
+          "landmark_1_1_1_min_z": 0.0,
+          "landmark_1_2_3_max_support": 8.162913875536333,
+          "landmark_1_2_3_max_x": 30.542827000000216,
+          "landmark_1_2_3_max_y": 0.0,
+          "landmark_1_2_3_max_z": 0.0,
+          "landmark_1_2_3_min_support": 0.4129990643336896,
+          "landmark_1_2_3_min_x": 1.5453009999998812,
+          "landmark_1_2_3_min_y": -1.0243e-10,
+          "landmark_1_2_3_min_z": 0.0,
+          "landmark_2_-1_3_max_support": 17.271266532640766,
+          "landmark_2_-1_3_max_x": 32.31158099999993,
+          "landmark_2_-1_3_max_y": -7.96158e-10,
+          "landmark_2_-1_3_max_z": 0.0,
+          "landmark_2_-1_3_min_support": 0.8100223207802628,
+          "landmark_2_-1_3_min_x": 1.5154129999998531,
+          "landmark_2_-1_3_min_y": 0.0,
+          "landmark_2_-1_3_min_z": 0.0,
+          "x_center": 16.913496999999552,
+          "x_max": 32.31158099999993,
+          "x_min": 1.5154129999998531,
+          "x_span": 30.79616800000008,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          32.31158099999993,
+          4.0893999999999985e-07,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "NotchbackTrunk",
+        "feature_deltas_mm": {
+          "landmark_1_-1_-1_max_support": 28.79907019797156,
+          "landmark_1_-1_-1_max_x": 49.881452999999965,
+          "landmark_1_-1_-1_max_y": 2.063700000000005e-07,
+          "landmark_1_-1_-1_max_z": 0.0,
+          "landmark_1_-1_-1_min_support": 26.183363560596263,
+          "landmark_1_-1_-1_min_x": 45.350916000000325,
+          "landmark_1_-1_-1_min_y": 0.0,
+          "landmark_1_-1_-1_min_z": 0.0,
+          "landmark_1_-1_1_max_support": 28.776100813859557,
+          "landmark_1_-1_1_max_x": 49.84166899999991,
+          "landmark_1_-1_1_max_y": 3.4667100000000015e-07,
+          "landmark_1_-1_1_max_z": 0.0,
+          "landmark_1_-1_1_min_support": 28.08077325876343,
+          "landmark_1_-1_1_min_x": 48.63732600000003,
+          "landmark_1_-1_1_min_y": 0.0,
+          "landmark_1_-1_1_min_z": 0.0,
+          "landmark_1_1_-1_max_support": 28.12738794214738,
+          "landmark_1_1_-1_max_x": 48.71806499999957,
+          "landmark_1_1_-1_max_y": 0.0,
+          "landmark_1_1_-1_max_z": 0.0,
+          "landmark_1_1_-1_min_support": 27.465552850310814,
+          "landmark_1_1_-1_min_x": 47.57173300000022,
+          "landmark_1_1_-1_min_y": -5.2939099999999996e-09,
+          "landmark_1_1_-1_min_z": 0.0,
+          "landmark_1_1_1_max_support": 28.33236749496973,
+          "landmark_1_1_1_max_x": 49.07310000000007,
+          "landmark_1_1_1_max_y": 0.0,
+          "landmark_1_1_1_max_z": 0.0,
+          "landmark_1_1_1_min_support": 27.465552850310814,
+          "landmark_1_1_1_min_x": 47.57173300000022,
+          "landmark_1_1_1_min_y": -5.2939099999999996e-09,
+          "landmark_1_1_1_min_z": 0.0,
+          "landmark_1_2_3_max_support": 13.10809353453078,
+          "landmark_1_2_3_max_x": 49.0459950000004,
+          "landmark_1_2_3_max_y": 0.0,
+          "landmark_1_2_3_max_z": 0.0,
+          "landmark_1_2_3_min_support": 13.331379187485481,
+          "landmark_1_2_3_min_x": 49.881452999999965,
+          "landmark_1_2_3_min_y": 2.063700000000005e-07,
+          "landmark_1_2_3_min_z": 0.0,
+          "landmark_2_-1_3_max_support": 26.63925523244916,
+          "landmark_2_-1_3_max_x": 49.83748299999979,
+          "landmark_2_-1_3_max_y": -1.1864999999999991e-07,
+          "landmark_2_-1_3_max_z": 0.0,
+          "landmark_2_-1_3_min_support": 25.99774430011894,
+          "landmark_2_-1_3_min_x": 48.63732600000003,
+          "landmark_2_-1_3_min_y": 0.0,
+          "landmark_2_-1_3_min_z": 0.0,
+          "support_xy_-1_max": 35.271513525812225,
+          "support_xy_-1_min": 32.06794023662178,
+          "support_xy_-2_max": 22.30766376030897,
+          "support_xy_-2_min": 21.751273435963526,
+          "support_xy_1_max": 34.44887412778644,
+          "support_xy_1_min": 33.6382949933527,
+          "support_xy_2_max": 21.773060340695338,
+          "support_xy_2_min": 21.274725754358997,
+          "support_xz_-1_max": 35.27151367173792,
+          "support_xz_-1_min": 32.06794023662178,
+          "support_xz_-2_max": 22.307663944892056,
+          "support_xz_-2_min": 20.281546203576795,
+          "support_xz_1_max": 35.24338213555484,
+          "support_xz_1_min": 32.06794023662178,
+          "support_xz_2_max": 22.285856915548266,
+          "support_xz_2_min": 21.751273435963412,
+          "support_yz_-1_max": 0.0,
+          "support_yz_-1_min": -3.743366505659651e-09,
+          "support_yz_-2_max": 0.0,
+          "support_yz_-2_min": -2.367528395552654e-09,
+          "support_yz_1_max": 0.0,
+          "support_yz_1_min": 1.4592563957194216e-07,
+          "support_yz_2_max": 0.0,
+          "support_yz_2_min": 9.229148645317764e-08,
+          "x_center": 47.616184500000145,
+          "x_max": 49.881452999999965,
+          "x_min": 45.350916000000325,
+          "x_span": 4.53053699999964,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          49.881452999999965,
+          4.99266e-07,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "NotchbackWindowrear",
+        "feature_deltas_mm": {
+          "landmark_1_-1_-1_max_support": 27.455269090673255,
+          "landmark_1_-1_-1_max_x": 47.55392100000017,
+          "landmark_1_-1_-1_max_y": -5.214470000000001e-10,
+          "landmark_1_-1_-1_max_z": 0.0,
+          "landmark_1_-1_-1_min_support": 17.723148111969977,
+          "landmark_1_-1_-1_min_x": 30.697393000000375,
+          "landmark_1_-1_-1_min_y": 0.0,
+          "landmark_1_-1_-1_min_z": 0.0,
+          "landmark_1_-1_1_max_support": 27.455269090673482,
+          "landmark_1_-1_1_max_x": 47.55392100000017,
+          "landmark_1_-1_1_max_y": -5.214470000000001e-10,
+          "landmark_1_-1_1_max_z": 0.0,
+          "landmark_1_-1_1_min_support": 17.935164409872186,
+          "landmark_1_-1_1_min_x": 31.064616000000115,
+          "landmark_1_-1_1_min_y": 0.0,
+          "landmark_1_-1_1_min_z": 0.0,
+          "landmark_1_1_-1_max_support": 25.79505104859527,
+          "landmark_1_1_-1_max_x": 44.678338999999596,
+          "landmark_1_1_-1_max_y": 0.0,
+          "landmark_1_1_-1_max_z": 0.0,
+          "landmark_1_1_-1_min_support": 18.744962825481366,
+          "landmark_1_1_-1_min_x": 32.46722799999998,
+          "landmark_1_1_-1_min_y": -2.76364e-10,
+          "landmark_1_1_-1_min_z": 0.0,
+          "landmark_1_1_1_max_support": 25.795051048594814,
+          "landmark_1_1_1_max_x": 44.678338999999596,
+          "landmark_1_1_1_max_y": 0.0,
+          "landmark_1_1_1_max_z": 0.0,
+          "landmark_1_1_1_min_support": 18.744962825481252,
+          "landmark_1_1_1_min_x": 32.46722799999998,
+          "landmark_1_1_1_min_y": -2.76364e-10,
+          "landmark_1_1_1_min_z": 0.0,
+          "landmark_1_2_3_max_support": 8.560947646683871,
+          "landmark_1_2_3_max_x": 40.776132999999845,
+          "landmark_1_2_3_max_y": 1.13900000000001,
+          "landmark_1_2_3_max_z": -3.673999999999978,
+          "landmark_1_2_3_min_support": 12.709319983986688,
+          "landmark_1_2_3_min_x": 47.55392100000017,
+          "landmark_1_2_3_min_y": -5.214470000000001e-10,
+          "landmark_1_2_3_min_z": 0.0,
+          "landmark_2_-1_3_max_support": 25.41863996867005,
+          "landmark_2_-1_3_max_x": 47.55392100000017,
+          "landmark_2_-1_3_max_y": -5.214470000000001e-10,
+          "landmark_2_-1_3_max_z": 0.0,
+          "landmark_2_-1_3_min_support": 16.60473570338536,
+          "landmark_2_-1_3_min_x": 31.064616000000115,
+          "landmark_2_-1_3_min_y": 0.0,
+          "landmark_2_-1_3_min_z": 0.0,
+          "lower_band_x": 45.993688499999735,
+          "lower_band_z": 0.0,
+          "support_xy_-1_max": 33.62570001147833,
+          "support_xy_-1_min": 21.774727537138006,
+          "support_xy_-2_max": 21.266759990997343,
+          "support_xy_-2_min": 13.892518614185633,
+          "support_xy_1_max": 31.592356479050977,
+          "support_xy_1_min": 22.9577970849341,
+          "support_xy_2_max": 19.980760625155426,
+          "support_xy_2_min": 14.519785769549799,
+          "support_xz_-1_max": 33.62589870811462,
+          "support_xz_-1_min": 21.67452414228319,
+          "support_xz_-2_max": 21.266885657551143,
+          "support_xz_-2_min": 13.714923834422052,
+          "support_xz_1_max": 33.625700011109075,
+          "support_xz_1_min": 21.70633475504883,
+          "support_xz_2_max": 20.37025638680734,
+          "support_xz_2_min": 13.89251861418552,
+          "support_yz_-1_max": 0.0,
+          "support_yz_-1_min": -1.9531398720573634e-10,
+          "support_yz_-2_max": 0.0,
+          "support_yz_-2_min": -1.2369127944111824e-10,
+          "support_yz_1_max": 0.0,
+          "support_yz_1_min": -3.688001015689224e-10,
+          "support_yz_2_max": 0.0,
+          "support_yz_2_min": -2.331717041670345e-10,
+          "upper_band_x": 32.49523100000033,
+          "x_center": 39.09649500000023,
+          "x_max": 47.554201999999805,
+          "x_min": 30.638788000000204,
+          "x_span": 16.9154139999996,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          47.554201999999805,
+          4.6059e-07,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "NotchbackWindowrearframe",
+        "feature_deltas_mm": {
+          "landmark_1_-1_-1_max_support": 27.4655528564233,
+          "landmark_1_-1_-1_max_x": 47.57173300000022,
+          "landmark_1_-1_-1_max_y": -5.2939099999999996e-09,
+          "landmark_1_-1_-1_max_z": 0.0,
+          "landmark_1_-1_-1_min_support": 17.63390939026226,
+          "landmark_1_-1_-1_min_x": 30.542827000000216,
+          "landmark_1_-1_-1_min_y": 0.0,
+          "landmark_1_-1_-1_min_z": 0.0,
+          "landmark_1_-1_1_max_support": 27.46555285642353,
+          "landmark_1_-1_1_max_x": 47.57173300000022,
+          "landmark_1_-1_1_max_y": -5.2939099999999996e-09,
+          "landmark_1_-1_1_max_z": 0.0,
+          "landmark_1_-1_1_min_support": 17.865819446390333,
+          "landmark_1_-1_1_min_x": 30.944507000000158,
+          "landmark_1_-1_1_min_y": 0.0,
+          "landmark_1_-1_1_min_z": 0.0,
+          "landmark_1_1_-1_max_support": 26.07891512339711,
+          "landmark_1_1_-1_max_x": 45.170006000000285,
+          "landmark_1_1_-1_max_y": 0.0,
+          "landmark_1_1_-1_max_z": 0.0,
+          "landmark_1_1_-1_min_support": 18.655099987832614,
+          "landmark_1_1_-1_min_x": 32.31158099999993,
+          "landmark_1_1_-1_min_y": -7.96158e-10,
+          "landmark_1_1_-1_min_z": 0.0,
+          "landmark_1_1_1_max_support": 26.07891512339711,
+          "landmark_1_1_1_max_x": 45.170006000000285,
+          "landmark_1_1_1_max_y": 0.0,
+          "landmark_1_1_1_max_z": 0.0,
+          "landmark_1_1_1_min_support": 18.703998571549164,
+          "landmark_1_1_1_min_x": 32.39627599999994,
+          "landmark_1_1_1_min_y": -1.69381e-07,
+          "landmark_1_1_1_min_z": 0.0,
+          "landmark_1_2_3_max_support": 8.604938045318931,
+          "landmark_1_2_3_max_x": 42.31673000000001,
+          "landmark_1_2_3_max_y": 1.1050000000000182,
+          "landmark_1_2_3_max_z": -4.1099999999999,
+          "landmark_1_2_3_min_support": 12.714080438676547,
+          "landmark_1_2_3_min_x": 47.57173300000022,
+          "landmark_1_2_3_min_y": -5.2939099999999996e-09,
+          "landmark_1_2_3_min_z": 0.0,
+          "landmark_2_-1_3_max_support": 25.428160884427598,
+          "landmark_2_-1_3_max_x": 47.57173300000022,
+          "landmark_2_-1_3_max_y": -5.2939099999999996e-09,
+          "landmark_2_-1_3_max_z": 0.0,
+          "landmark_2_-1_3_min_support": 16.581555601351283,
+          "landmark_2_-1_3_min_x": 31.02124999999978,
+          "landmark_2_-1_3_min_y": 0.0,
+          "landmark_2_-1_3_min_z": 0.0,
+          "support_xy_-1_max": 33.63829500083921,
+          "support_xy_-1_min": 21.597040088307722,
+          "support_xy_-2_max": 21.27472576382911,
+          "support_xy_-2_min": 13.859795548189254,
+          "support_xy_1_max": 31.940017548837204,
+          "support_xy_1_min": 22.847738035395196,
+          "support_xy_2_max": 20.200640792014838,
+          "support_xy_2_min": 14.450178314585855,
+          "support_xz_-1_max": 33.638294997095954,
+          "support_xz_-1_min": 21.562672577421836,
+          "support_xz_-2_max": 21.274725759094054,
+          "support_xz_-2_min": 13.645782376489706,
+          "support_xz_1_max": 33.63829499709618,
+          "support_xz_1_min": 21.64395733034644,
+          "support_xz_2_max": 21.27472575909451,
+          "support_xz_2_min": 13.883152619855082,
+          "support_yz_-1_max": 0.0,
+          "support_yz_-1_min": -5.630909072351642e-10,
+          "support_yz_-2_max": 0.0,
+          "support_yz_-2_min": -3.560671757441014e-10,
+          "support_yz_1_max": 0.0,
+          "support_yz_1_min": -3.743366505659651e-09,
+          "support_yz_2_max": 0.0,
+          "support_yz_2_min": -2.367528395552654e-09,
+          "x_center": 39.023789000000306,
+          "x_max": 47.57173300000022,
+          "x_min": 30.475844999999936,
+          "x_span": 17.095888000000286,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          47.57173300000022,
+          4.99959e-07,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "NotchbackWindowside",
+        "feature_deltas_mm": {
+          "landmark_1_-1_-1_max_support": 20.983378686802553,
+          "landmark_1_-1_-1_max_x": 36.34427800000003,
+          "landmark_1_-1_-1_max_y": 0.0,
+          "landmark_1_-1_-1_max_z": 0.0,
+          "landmark_1_-1_-1_min_support": 0.8668417770651118,
+          "landmark_1_-1_-1_min_x": 1.501414000000068,
+          "landmark_1_-1_-1_min_y": 0.0,
+          "landmark_1_-1_-1_min_z": 0.0,
+          "landmark_1_-1_1_max_support": 20.970116951119508,
+          "landmark_1_-1_1_max_x": 36.3213080000005,
+          "landmark_1_-1_1_max_y": 0.0,
+          "landmark_1_-1_1_max_z": 0.0,
+          "landmark_1_-1_1_min_support": 0.8216739334557133,
+          "landmark_1_-1_1_min_x": 1.423180999999886,
+          "landmark_1_-1_1_min_y": 0.0,
+          "landmark_1_-1_1_min_z": 0.0,
+          "landmark_1_1_-1_max_support": 20.32682750768481,
+          "landmark_1_1_-1_max_x": 38.98109799999975,
+          "landmark_1_1_-1_max_y": -0.9470000000001164,
+          "landmark_1_1_-1_max_z": 2.826999999999998,
+          "landmark_1_1_-1_min_support": 0.8668417770649057,
+          "landmark_1_1_-1_min_x": 1.501414000000068,
+          "landmark_1_1_-1_min_y": 0.0,
+          "landmark_1_1_-1_min_z": 0.0,
+          "landmark_1_1_1_max_support": 20.970116951119508,
+          "landmark_1_1_1_max_x": 36.3213080000005,
+          "landmark_1_1_1_max_y": 0.0,
+          "landmark_1_1_1_max_z": 0.0,
+          "landmark_1_1_1_min_support": 0.8216739334557133,
+          "landmark_1_1_1_min_x": 1.423180999999886,
+          "landmark_1_1_1_min_y": 0.0,
+          "landmark_1_1_1_min_z": 0.0,
+          "landmark_1_2_3_max_support": 7.70064974464276,
+          "landmark_1_2_3_max_x": 38.767193000000134,
+          "landmark_1_2_3_max_y": 1.3530000000000655,
+          "landmark_1_2_3_max_z": -4.220000000000027,
+          "landmark_1_2_3_min_support": 0.3803611215262208,
+          "landmark_1_2_3_min_x": 1.423180999999886,
+          "landmark_1_2_3_min_y": 0.0,
+          "landmark_1_2_3_min_z": 0.0,
+          "landmark_2_-1_3_max_support": 19.203488340217064,
+          "landmark_2_-1_3_max_x": 35.92643700000008,
+          "landmark_2_-1_3_max_y": 0.0,
+          "landmark_2_-1_3_max_z": 0.0,
+          "landmark_2_-1_3_min_support": 0.7607222430524416,
+          "landmark_2_-1_3_min_x": 1.423180999999886,
+          "landmark_2_-1_3_min_y": 0.0,
+          "landmark_2_-1_3_min_z": 0.0,
+          "x_center": 18.96492500000022,
+          "x_max": 36.50666900000033,
+          "x_min": 1.423180999999886,
+          "x_span": 35.08348800000044,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          36.50666900000033,
+          0.0,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "NotchbackWindowsideframe",
+        "feature_deltas_mm": {
+          "x_center": 22.043236999999863,
+          "x_max": 42.66933199999994,
+          "x_min": 1.4171420000000126,
+          "x_span": 41.25218999999993,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          42.66933199999994,
+          0.0,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "OCDADetailedUnderbody",
+        "feature_deltas_mm": {
+          "x_center": 24.937715000000026,
+          "x_max": 49.87543000000005,
+          "x_min": 0.0,
+          "x_span": 49.87543000000005,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          49.87543000000005,
+          4.999999999866223e-07,
+          5.000000000005e-07
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "Powertrain",
+        "feature_deltas_mm": {
+          "x_center": 0.14815099999998438,
+          "x_max": 0.29630199999996876,
+          "x_min": 0.0,
+          "x_span": 0.29630199999996876,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          0.29630199999996876,
+          4.77999999999991e-07,
+          1.0000000000287557e-07
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "Rimsfront",
+        "feature_deltas_mm": {
+          "x_center": 0.0,
+          "x_max": 0.0,
+          "x_min": 0.0,
+          "x_span": 0.0,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          4.0000000001150227e-07,
+          0.0,
+          5.000000000005e-07
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "Rimsrear",
+        "feature_deltas_mm": {
+          "x_center": 35.090470000000096,
+          "x_max": 35.090470000000096,
+          "x_min": 35.09046999999964,
+          "x_span": 4.547473508864641e-13,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          35.090470000000096,
+          0.0,
+          3.999999999976245e-07
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "TirePlinthfront",
+        "feature_deltas_mm": {
+          "x_center": 0.0,
+          "x_max": 0.0,
+          "x_min": 0.0,
+          "x_span": 0.0,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          3.999999999976245e-07,
+          0.0,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "TirePlinthrear",
+        "feature_deltas_mm": {
+          "x_center": 35.09046999999964,
+          "x_max": 35.09046999999964,
+          "x_min": 35.090470000000096,
+          "x_span": -4.547473508864641e-13,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          35.090470000000096,
+          0.0,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "Tiresfront",
+        "feature_deltas_mm": {
+          "x_center": 0.0,
+          "x_max": 0.0,
+          "x_min": 0.0,
+          "x_span": 0.0,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          5.000000000005e-07,
+          0.0,
+          3.999999999976245e-07
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "Tiresrear",
+        "feature_deltas_mm": {
+          "x_center": 35.09046999999964,
+          "x_max": 35.090470000000096,
+          "x_min": 35.09046999999964,
+          "x_span": 4.547473508864641e-13,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          35.090470000000096,
+          0.0,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "WheelSupportfront1",
+        "feature_deltas_mm": {
+          "x_center": 0.0,
+          "x_max": 0.0,
+          "x_min": 0.0,
+          "x_span": 0.0,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          2.0000000000228169e-07,
+          0.0,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "WheelSupportfront2",
+        "feature_deltas_mm": {
+          "x_center": 0.0,
+          "x_max": 0.0,
+          "x_min": 0.0,
+          "x_span": 0.0,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "unexpected_axes": []
+      },
+      {
+        "part": "WheelSupportrear",
+        "feature_deltas_mm": {
+          "x_center": 35.090470000000096,
+          "x_max": 35.090470000000096,
+          "x_min": 35.09046999999964,
+          "x_span": 4.547473508864641e-13,
+          "y_center": 0.0,
+          "y_max": 0.0,
+          "y_min": 0.0,
+          "y_span": 0.0,
+          "z_center": 0.0,
+          "z_max": 0.0,
+          "z_min": 0.0,
+          "z_span": 0.0
+        },
+        "max_corner_delta_mm": [
+          35.090470000000096,
+          0.0,
+          5.000000000005e-07
+        ],
+        "unexpected_axes": []
+      }
+    ]
+  },
+  "vehicle_length_from_stl": {
+    "method": "rear_minus_front_tire_bbox_center_x_delta",
+    "limits_mm": [
+      -150,
+      200
+    ],
+    "estimate_mm": 35.09046999999964,
+    "status": "pass",
+    "boundary_distance_mm": 164.90953000000036
+  },
+  "geometry_requirements": {},
+  "ground_z_mm": null,
+  "inputs": {
+    "baseline": "D:\\metax\\.tmp\\drivaer_4.stl",
+    "candidate": "D:\\metax\\.tmp\\drivaer_4_stretch50.stl",
+    "unit": "m",
+    "axes": "x-front-to-rear,y-lateral,z-up"
+  }
+}

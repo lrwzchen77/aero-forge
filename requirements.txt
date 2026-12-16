@@ -1,0 +1,5 @@
+# Local result-collection / GeoCheck demo dependencies (training runs on C550 with preinstalled PyTorch/MACA).
+numpy
+scipy>=1.10,<2
+trimesh>=5.2.3,<6
+paramiko

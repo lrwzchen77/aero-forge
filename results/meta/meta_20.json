@@ -1,0 +1,22 @@
+{
+  "run_id": 20,
+  "n_faces_total": 8270173,
+  "n_samples": 70000,
+  "seed": 0,
+  "q_inf": 756.1772,
+  "u_inf": 38.88900101571137,
+  "aRef": 2.132,
+  "aRefRef": 2.17,
+  "cd_ref_csv": 0.2751891,
+  "cd_ref_csv_constref": 0.2703701,
+  "cd_full_from_fields": 0.2751890396884861,
+  "cd_full_from_fields_constref": 0.2703700611132961,
+  "cd_sampled_from_fields": 0.27749879993560794,
+  "area_rel_err": 4.3616187270891086e-07,
+  "transform_scale": 1.0529823243128262,
+  "p_min": -4062.169921875,
+  "p_max": 775.5181274414062,
+  "wss_abs_max": 40.62154006958008,
+  "p_mean": -238.3353271484375,
+  "wss_abs_mean": 0.8936132192611694
+}

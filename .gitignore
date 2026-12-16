@@ -1,0 +1,48 @@
+# 操作系统与编辑器产生的本地文件
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+*.swp
+*.swo
+*.tmp
+.idea/
+.vscode/
+
+# 本地环境变量与凭据；保留可公开的配置示例
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.ssh/
+.aws/
+id_rsa
+id_ed25519
+
+# Python 环境与缓存
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# 前端依赖与工具缓存
+node_modules/
+.cache/
+
+# 下载的数据与模型文件放在以下目录；提供获取说明
+**/data/raw/
+**/data/downloads/
+**/models/downloads/
+**/checkpoints/
+
+# 保留课题讲义、Notebook、结果图表、运行记录及各目录的 .gitkeep。
+# 不统一忽略 results/、docs/、materials/、*.log、*.csv 或文档附件。
+
+# 预览面板生成的本地缓存文件
+*.miora
