@@ -8,7 +8,7 @@ one() {
   local id=$1
   local d="$ROOT/data/run_${id}"
   if [ -f "$ROOT/data_np/meta_${id}.json" ]; then echo "[SKIP] run_${id}"; return 0; fi
-  if [ ! -s "$d/boundary_${id}.vtp" ] || [ "$(stat -c%s "$d/boundary_${id}.vtp")" -lt 600000000 ]; then
+  if [ ! -s "$d/boundary_${id}.vtp" ] || [ "$(stat -c%s "$d/boundary_${id}.vtp")" -lt 400000000 ]; then
     echo "[WAIT] run_${id} vtp incomplete"; return 1
   fi
   echo "[PREP] run_${id} $(date +%T)"

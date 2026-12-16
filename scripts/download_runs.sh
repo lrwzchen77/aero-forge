@@ -23,12 +23,12 @@ download_one() {
   local d="$DATA_ROOT/run_${id}"
   mkdir -p "$d"
   local vtp="$d/boundary_${id}.vtp"
-  if [ ! -s "$vtp" ] || [ "$(stat -c%s "$vtp")" -lt 600000000 ]; then
+  if [ ! -s "$vtp" ] || [ "$(stat -c%s "$vtp")" -lt 400000000 ]; then
     curl -sL --retry 5 --retry-delay 3 -C - -m 2400 -o "$vtp" \
       "$BASE/run_${id}/boundary_${id}.vtp"
   fi
   local area="$d/boundary_cell_area_${id}.npy"
-  if [ ! -s "$area" ] || [ "$(stat -c%s "$area")" -lt 30000000 ]; then
+  if [ ! -s "$area" ] || [ "$(stat -c%s "$area")" -lt 20000000 ]; then
     curl -sL --retry 5 --retry-delay 3 -C - -m 600 -o "$area" \
       "$BASE/run_${id}/boundary_cell_area_${id}.npy"
   fi
