@@ -1,0 +1,12 @@
+{
+  "label": "run_4",
+  "output": "/data/aerodynamics-baseline/inference/run_4.npz",
+  "n_points": 8192,
+  "ncell": 8140177,
+  "checkpoint": "/data/aerodynamics-baseline/checkpoints/geopt8l_medium.pt",
+  "fx_pressure": -528.4382219618758,
+  "fx_shear": -44.62349368123992,
+  "velocity": 38.889,
+  "area_ref": 2.064,
+  "cd_pred": 0.36717080938554614
+}

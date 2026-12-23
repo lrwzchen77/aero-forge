@@ -16,6 +16,8 @@
 │   ├── 开源说明.md                # 许可证与版权说明
 │   ├── 实验记录.md                # 实验设计、命令、全部结果、失败记录
 │   ├── 环境与卡点记录.md          # C550 环境/数据/模型/工具卡点与解决方案
+│   ├── 官方参考基线复现记录.md    # 2026-12-23 按官方更新口径的 C550 全链路实测
+│   ├── 官方参考基线说明.md        # 课程仓库 examples/README.md（12-18 更新）副本
 │   └── geocheck.md                # 组委会 GeoCheck 几何检查指南（引用）
 ├── scripts/
 │   ├── env.sh / setup.sh          # C550 环境变量；GeoPT 固定 commit + 权重
@@ -32,6 +34,13 @@
 │   ├── dataset_summary.csv / dataset_meta_summary.json / meta/
 │   ├── figures/{training_metrics.pdf,png, cd_scatter.png}
 │   ├── geocheck/*.json
+│   └── analysis_summary.md
+├── results_official/              # 按官方 Medium 口径的真机实测（2026-12-23）
+│   ├── results/*.json / train_log.json / norm.json
+│   ├── checkpoints/geopt8l_medium.pt   # 本地保留，*.pt 由 .gitignore 排除
+│   ├── inference/*.json, *.npz    # run_4、原车/候选车 3 个种子成对复算
+│   ├── geocheck/*.json            # 官方 case_2a 自检、重试、候选区域检查
+│   ├── scripts/make_rear_candidate.py, intent.json
 │   └── analysis_summary.md
 ├── src/ · notebooks/              # 预留目录（代码在 scripts/）
 ```
@@ -53,7 +62,11 @@ GeoCheck 报告均保存在本仓库中，可由第三方核查。
   **同架构 Transolver-8L 从零训练** 的压力 L2、壁面剪切 L2、Cd MARE、训练耗时与峰值显存。
 - **验证方式**：以官方 `force_mom_<id>.csv` 校验 Cd 积分器（全网格相对误差 2.19e-7）；
   以独立测试 run 比较模型误差；以 GeoCheck 校验几何约束。所有模型输出均为**计算预测**，
-  **未经 CFD 或风洞独立验证**；官方 `case_2a` 基准未获取，GeoCheck 演示使用公开 `run_4` 车模并明确标注。
+  **未经 CFD 或风洞独立验证**。
+- **官方口径复现（2026-12-23 新增）**：课程仓库 12-18 更新后公布了完整参考基线、共享数据与官方 `case_2a` 基准；
+  已在 C550 上按官方 Medium 划分（133/34/50、每车 8,192 面元、50 epoch）完成训练/评测/单车推理与
+  GeoCheck 正式标定，结果见 `results_official/` 与 `docs/官方参考基线复现记录.md`。
+  两套口径评测表面不同，Cd MARE 不可直接横向比较。
 
 ## 成员与贡献
 
@@ -104,7 +117,9 @@ curl -L -o /data/aero_work/repo/GeoPT/checkpoints/GeoPT_8layers.pt \
 ```
 
 GeoCheck 演示用 STL：`https://hf-mirror.com/datasets/neashton/drivaerml/resolve/main/run_4/drivaer_4.stl`
-（136 MB，仅本地使用；官方 `case_2a` 基准待组委会服务器路径公布）。
+（136 MB，仅本地使用）。
+官方口径（12-18 更新）：数据与 `case_2a` 基准位于容器共享目录 `/mnt/moark-models/wintercamp-2027/04-aerodynamics/`，
+按课程仓库 `topics/04-aerodynamics/examples/README.md` 与 `config.yaml` 复现。
 
 ## 运行命令与预期输出
 
@@ -129,7 +144,22 @@ python scripts/make_stretch_candidate.py drivaer_4.stl rear50.stl 0.050 3.61
 
 ## 结果与验证证据
 
-### 1. 基线对照（200 epoch，11/4/4 runs，seed=0）
+### 0. 官方参考基线真机复现（Medium：133/34/50，8,192 面元，50 epoch，seed=42）
+
+| 集合 | 压力相对 L2 | 壁面剪切相对 L2 | Cd MARE | 官方预期 Cd MARE |
+| --- | ---: | ---: | ---: | ---: |
+| Val（34 辆） | 0.2151 ± 0.0152 | 0.3317 ± 0.0136 | 0.1221 | 0.1309 |
+| Test（50 辆） | 0.2086 ± 0.0115 | 0.3269 ± 0.0117 | 0.1501 | 0.1308 |
+
+- 真实标签在 8,192 评测面元上的 Cd MARE：Val 0.1242、Test 0.1341；`run_1` 全网格自检 `Cd=0.3035117`（误差 6.02e-09）。
+- 训练 166.5 s，50 epoch，loss 0.8147 → 0.1198；数据与权重全部来自容器共享目录。
+- 官方 `case_2a` 基准自检 `pass`，后围 +50 mm 候选 `pass`（`vehicle_length +50.000 mm`、`rear_overhang +50.000 mm`、`region_check=pass`、`mesh.increases={}`、16 项参数求解无失败）。
+- 原车 / 候选车预测 Cd（3 个采样种子）：0.265445→0.249154（−6.14%）、0.271376→0.256670（−5.42%）、0.242476→0.236635（−2.41%）；**仅模型预测，未经 CFD/风洞核验**。
+- 证据：[`results_official/analysis_summary.md`](results_official/analysis_summary.md)、[`docs/官方参考基线复现记录.md`](docs/官方参考基线复现记录.md)。
+
+### 1. 自建探索基线对照（200 epoch，11/4/4 runs，70k 面积加权面元，seed=0）
+
+> 此口径为官方基线公布前的独立探索，评测面元与官方 Medium 不同，下列 Cd MARE 不可与 §0 直接比较。
 
 | 集合/指标 | GeoPT-8L 微调 | 从零训练 Transolver-8L | 相对变化 |
 | --- | ---: | ---: | ---: |
@@ -157,8 +187,8 @@ python scripts/make_stretch_candidate.py drivaer_4.stl rear50.stl 0.050 3.61
 - 后围局部 +50 mm 候选（x>3.61 m C1 平滑位移，intent `Rear_Overhang: positive`）：
   `status=pass`、`rear_overhang +50.00 mm`、`vehicle_length +50.00 mm`、`region_check=pass`、`mesh.increases={}`。
 - 反例：从 x>1.30 m 全车平滑拉长 +50 mm 被拒（`boundary_edges +272`）→ 说明“改动看起来合理”仍需网格检查。
-- 证据：`results/geocheck/geocheck_*.json`。因官方 `case_2a` 基准未获取，演示未运行
-  `--ansa-calibration`，**16 项 Table 5 参数估计未完成**。
+- 证据：`results/geocheck/geocheck_*.json`。该演示使用公开 `run_4` 车模，未运行 `--ansa-calibration`；
+  官方 `case_2a` 基准公布后的正式标定与候选检查见 §0 与 `results_official/geocheck/`。
 
 ### 4. GPU 实测记录
 

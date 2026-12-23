@@ -1,0 +1,14 @@
+{
+  "label": "DrivAer_Notchback_baseline_geometry",
+  "output": "/data/aerodynamics-baseline/inference/baseline_s43.npz",
+  "n_points": 8192,
+  "ncell": 8463319,
+  "checkpoint": "/data/aerodynamics-baseline/checkpoints/geopt8l_medium.pt",
+  "fx_pressure": -400.99411570818836,
+  "fx_shear": -44.30755556896267,
+  "velocity": 38.889,
+  "area_ref": 2.17,
+  "cd_pred": 0.2713757491829082,
+  "seed": 43,
+  "normals_flipped": true
+}

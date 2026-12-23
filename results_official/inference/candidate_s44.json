@@ -1,0 +1,14 @@
+{
+  "label": "candidate_rear50mm",
+  "output": "/data/aerodynamics-baseline/inference/candidate_s44.npz",
+  "n_points": 8192,
+  "ncell": 8463319,
+  "checkpoint": "/data/aerodynamics-baseline/checkpoints/geopt8l_medium.pt",
+  "fx_pressure": -343.39073181557694,
+  "fx_shear": -44.903933656647425,
+  "velocity": 38.889,
+  "area_ref": 2.17,
+  "cd_pred": 0.2366345391070138,
+  "seed": 44,
+  "normals_flipped": true
+}
