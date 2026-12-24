@@ -29,6 +29,20 @@ train_and_eval() {
 
 # A: 延长训练 + 余弦退火 + 验证集选点（官方损失）
 train_and_eval abl_A 100 cosine mse 42
+train_and_eval abl_A_s43 100 cosine mse 43
+train_and_eval abl_A_s44 100 cosine mse 44
+
+echo "=== A_ens: A 的三个种子集成 ==="
+for sp in val test; do
+    $PY ensemble.py \
+        --ensemble-dirs "$WORK/predictions/abl_A/$sp" \
+                        "$WORK/predictions/abl_A_s43/$sp" \
+                        "$WORK/predictions/abl_A_s44/$sp" \
+        --out-dir "$WORK/predictions/abl_A_ens/$sp"
+    $PY official/calc_cd.py --config "$CFG" --eval-split "$sp" \
+        --predictions-dir "$WORK/predictions/abl_A_ens/$sp" \
+        --output "$WORK/results/abl_A_ens_${sp}_cd.json"
+done
 
 # B: A + 面积加权 + 剪切通道 2 倍加权
 train_and_eval abl_B 100 cosine area_shear 42 2.0
@@ -48,6 +62,9 @@ for sp in val test; do
         --predictions-dir "$WORK/predictions/abl_C_ens/$sp" \
         --output "$WORK/results/abl_C_ens_${sp}_cd.json"
 done
+
+# D: 平方根面积加权 + 剪切通道 1.5 倍加权（兼顾 Cd 积分与场 L2）
+train_and_eval abl_D 100 cosine area_soft_shear 42 1.5
 
 echo "=== 汇总 ==="
 $PY ensemble.py --summarize "$WORK"/results/*_cd.json \
