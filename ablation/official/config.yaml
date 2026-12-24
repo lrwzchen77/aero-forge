@@ -1,0 +1,36 @@
+# GeoPT 8L 参考训练配置（DrivAerML / Medium 划分）
+data_root: /mnt/moark-models/wintercamp-2027/04-aerodynamics
+work_dir: /data/aero_ablation/work
+geopt_path: /data/aerodynamics-validation/GeoPT
+splits_dir: splits
+split: medium
+sample_cells: 8192
+seed: 42
+
+model:
+  pretrained: Pre-trained_Weights/GeoPT_8layers.pt
+  n_layers: 8
+  n_hidden: 256
+  n_heads: 8
+  slice_num: 32
+  mlp_ratio: 2
+  fun_dim: 11
+  space_dim: 3
+  out_dim: 4
+  geotype: unstructured
+  act: gelu
+  dropout: 0.0
+
+train:
+  save_name: geopt8l_medium
+  epochs: 50
+  batch_size: 1
+  optimizer: AdamW
+  lr: 0.0001
+  weight_decay: 0.01
+  checkpoint_every: 5
+
+evaluation:
+  velocity: 38.889   # m/s，DrivAerML 来流速度
+  # 参考面积取自每辆车的 geo_ref_i.csv 中的 aRef
+
