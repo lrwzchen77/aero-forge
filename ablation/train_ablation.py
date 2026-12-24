@@ -68,14 +68,15 @@ def lr_at_epoch(epoch, base_lr, epochs, scheduler, warmup):
     return base_lr * 0.5 * (1.0 + math.cos(math.pi * min(1.0, progress)))
 
 
-def loss_fn(pred, target, area, kind, shear_weight):
+def loss_fn(pred, target, area, kind, shear_weight, area_power=1.0):
     sq = (pred - target) ** 2  # (N, 4)
     if kind == "mse":
         return sq.mean()
-    weights = area / area.mean().clamp_min(1e-12)
-    if kind == "area":
+    power = 0.5 if kind.startswith("area_soft") else area_power
+    weights = (area / area.mean().clamp_min(1e-12)).pow(power)
+    if kind in ("area", "area_soft"):
         return (sq.mean(dim=-1) * weights).mean()
-    if kind == "area_shear":
+    if kind in ("area_shear", "area_soft_shear"):
         cw = torch.tensor([1.0, shear_weight, shear_weight, shear_weight],
                           device=sq.device, dtype=sq.dtype)
         return ((sq * cw).mean(dim=-1) * weights).mean()
@@ -132,8 +133,10 @@ def main():
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--scheduler", choices=("none", "cosine"), default="none")
     ap.add_argument("--warmup-epochs", type=int, default=3)
-    ap.add_argument("--loss", choices=("mse", "area", "area_shear"), default="mse")
+    ap.add_argument("--loss", choices=("mse", "area", "area_shear", "area_soft", "area_soft_shear"),
+                    default="mse")
     ap.add_argument("--shear-weight", type=float, default=2.0)
+    ap.add_argument("--area-power", type=float, default=1.0)
     ap.add_argument("--val-every", type=int, default=5)
     ap.add_argument("--pred-dir", type=Path, default=None, help="覆盖预测输出目录")
     args = ap.parse_args()
@@ -203,7 +206,7 @@ def main():
             target = (y - mean) / std
             optimizer.zero_grad()
             pred = model(x, fx)
-            loss = loss_fn(pred, target, area, args.loss, args.shear_weight)
+            loss = loss_fn(pred, target, area, args.loss, args.shear_weight, args.area_power)
             loss.backward()
             optimizer.step()
             total_loss += loss.item()
