@@ -154,9 +154,9 @@ def main():
     val_ids = sorted(int(s.split("_")[-1]) for s in split["val"])
     eval_ids = sorted(int(s.split("_")[-1]) for s in split[args.eval_split])
 
-    train_data = load_cache(cache_dir, train_ids)
-    val_data = load_cache(cache_dir, val_ids)
-    eval_data = load_cache(cache_dir, eval_ids) if args.mode == "eval" else {}
+    train_data = load_cache(work_dir, train_ids)
+    val_data = load_cache(work_dir, val_ids)
+    eval_data = load_cache(work_dir, eval_ids) if args.mode == "eval" else {}
 
     norm_path = work_dir / "results" / f"{args.save_name}_norm.json"
     if args.mode == "eval":
