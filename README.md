@@ -42,6 +42,13 @@
 │   ├── geocheck/*.json            # 官方 case_2a 自检、重试、候选区域检查
 │   ├── scripts/make_rear_candidate.py, intent.json
 │   └── analysis_summary.md
+├── ablation/                      # 官方 Medium 口径精度消融 A/A_ens/B/C/D 脚本与官方副本
+│   ├── train_ablation.py / ensemble.py / make_summary.py
+│   ├── run_ablation.sh / README.md / official/
+│   └── 结果见 ../results_ablation/
+├── results_ablation/              # 2026-12-25 C550 消融实测（含全部 *_cd.json 与对比表）
+│   ├── results/*.json
+│   └── analysis_summary.md
 ├── src/ · notebooks/              # 预留目录（代码在 scripts/）
 ```
 
@@ -157,6 +164,26 @@ python scripts/make_stretch_candidate.py drivaer_4.stl rear50.stl 0.050 3.61
 - 原车 / 候选车预测 Cd（3 个采样种子）：0.265445→0.249154（−6.14%）、0.271376→0.256670（−5.42%）、0.242476→0.236635（−2.41%）；**仅模型预测，未经 CFD/风洞核验**。
 - 证据：[`results_official/analysis_summary.md`](results_official/analysis_summary.md)、[`docs/官方参考基线复现记录.md`](docs/官方参考基线复现记录.md)。
 
+### 0.1 精度消融（同一官方 Medium 口径，100 epoch + cosine + 验证选点）
+
+误差分解显示官方 Cd MARE 0.1501 中约 0.1341 来自 8,192 均匀随机面元的积分方差（真值标签同口径即 0.1341），
+模型真实同面元残差约 0.0622，且 50 epoch 损失仍单调下降。据此在 C550 上做了 5 组对照（完整表见
+[`results_ablation/analysis_summary.md`](results_ablation/analysis_summary.md)，脚本见 [`ablation/`](ablation/)）：
+
+| 组（Test 50 辆） | 官方 Cd MARE | 同面元模型误差 | 压力 L2 | 剪切 L2 |
+| --- | ---: | ---: | ---: | ---: |
+| 官方 50 epoch 基线 | 0.1501 | 0.0622 | 0.2086 | 0.3269 |
+| A：100 epoch + cosine + 验证选点 | 0.1473 | 0.0567 | 0.1847 | 0.2888 |
+| A_ens：A 三 seed 集成 | 0.1437 | 0.0501 | **0.1731** | **0.2755** |
+| C：B 三 seed 集成（线性面积 + 剪切×2） | 0.1401 | **0.0350** | 0.2301 | 0.4054 |
+| D：A + √面积加权 + 剪切×1.5 | **0.1364** | 0.0441 | 0.1948 | 0.3124 |
+
+- **A** 证实官方 50 epoch 未收敛，场误差降约 12%；**A_ens** 在表面场精度上最优（压力 −17.0%、剪切 −15.7%）。
+- 均匀随机面元面积分布高度偏斜（`area/mean` 中位 0.183、最大 21.0、前 1% 占 15% 权重），线性面积加权（B/C）
+  直接对齐 Cd 面积积分，同面元 Cd 残差降 43.7%，但牺牲全局面元 L2；**D** 用平方根面积加权折中，取得最低官方 Cd MARE（−9.1%）
+  且场 L2 仍优于基线。
+- 从不同时最大化两类的目标看：首选 **D**（Cd 最优）或 **A_ens**（场 L2 最优）；所有改进仍是模型预测，未经 CFD/风洞验证。
+
 ### 1. 自建探索基线对照（200 epoch，11/4/4 runs，70k 面积加权面元，seed=0）
 
 > 此口径为官方基线公布前的独立探索，评测面元与官方 Medium 不同，下列 Cd MARE 不可与 §0 直接比较。
@@ -211,13 +238,16 @@ python scripts/make_stretch_candidate.py drivaer_4.stl rear50.stl 0.050 3.61
 | 模型训练 | GeoPT + 自写 train_geopt.py（C550） | 11 run → 指标/历史/权重 | `results/*_metrics.json`、`*_run.log` | 目标重复归一化 bug → 定位并复跑 |
 | 几何检查 | GeoCheck（本地 trimesh） | STL+intent → JSON 报告 | `results/geocheck/*.json` | case2a 哈希不匹配 → 演示不做 ANSA；网格失败 → 局部化 |
 | 结果汇总 | pandas/matplotlib（C550 出图） | 原始 JSON/CSV → 图表/摘要 | `results/figures/`、`analysis_summary.md` | 本地无 matplotlib → C550 生成后拉回 |
+| 精度消融 | `ablation/train_ablation.py` + `ensemble.py`（C550） | 官方 Medium 缓存 → A/A_ens/B/C/D 指标 | `results_ablation/`、`ablation/` | SSH 长会话 5 min 断开 → 容器后台脚本 + 短轮询；s43 曾中断于 38 epoch → 补训至 100 epoch |
 
 ## 局限与后续
 
-- 仅 11 个训练 run、4 验证/4 测试 run、单随机种子与单次训练；结果不具统计显著性。
-- 壁面剪切 L2 仍约 0.51；Cd MARE 低可能部分来自误差在积分中抵消，不能推断局部流场精确。
-- 未使用完整 DrivAerML 划分与体流场；未开展 CFD/风洞验证；未获取官方 `case_2a` 基准与共享数据路径。
-- 后续：多 seed 重复、增加训练 run/采样点、加权/物理一致损失、压差/摩擦阻力分解、官方基准几何标定与 CFD 复核。
+- 自建探索口径仅 11 个训练 run、4 验证/4 测试 run、单随机种子；结果不具统计显著性。
+- 自建口径壁面剪切 L2 仍约 0.51；Cd MARE 低可能部分来自误差在积分中抵消，不能推断局部流场精确。
+- 官方 Medium 口径下 Cd MARE 受 8,192 随机面元积分方差主导（真值标签下界 Test 0.1341），评估必须同时看同面元模型误差与固定面元场 L2。
+- 官方 `case_2a` 基准自检中仍有 4 项 ANSA 参数报 `calibration_solver_failed`（候选报告中 16 项全部求解成功），待助教确认。
+- 未使用完整 full 划分与体流场；未开展 CFD/风洞验证；候选车减阻仅为模型预测。
+- 后续：扩展 full 划分、物理一致损失、压差/摩擦阻力分解、CFD 复核候选车。
 
 ## 组内复现与展示
 

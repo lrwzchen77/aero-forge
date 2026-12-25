@@ -1,0 +1,164 @@
+{
+  "abl_A_ens_test_cd": {
+    "n_runs": 50,
+    "cd_mare_official": 0.14367079129264226,
+    "cd_mare_truth_sampling": 0.13414766766943326,
+    "cd_mare_model_same_faces": 0.05006135621855298,
+    "cd_bias_model_same_faces": -0.026423208630450726,
+    "pressure_rel_l2_mean": 0.1731349275598777,
+    "shear_rel_l2_mean": 0.27551896442567686
+  },
+  "abl_A_ens_val_cd": {
+    "n_runs": 34,
+    "cd_mare_official": 0.1058515954728578,
+    "cd_mare_truth_sampling": 0.12415758668206299,
+    "cd_mare_model_same_faces": 0.06119651312286784,
+    "cd_bias_model_same_faces": -0.005909898403163108,
+    "pressure_rel_l2_mean": 0.17782984866042983,
+    "shear_rel_l2_mean": 0.279189199078948
+  },
+  "abl_A_s43_test_cd": {
+    "n_runs": 50,
+    "cd_mare_official": 0.15504205255288186,
+    "cd_mare_truth_sampling": 0.13414766766943326,
+    "cd_mare_model_same_faces": 0.058398000865172515,
+    "cd_bias_model_same_faces": -0.027143962447535527,
+    "pressure_rel_l2_mean": 0.1871048098660129,
+    "shear_rel_l2_mean": 0.292334954139146
+  },
+  "abl_A_s43_val_cd": {
+    "n_runs": 34,
+    "cd_mare_official": 0.10900657741971016,
+    "cd_mare_truth_sampling": 0.12415758668206299,
+    "cd_mare_model_same_faces": 0.06532318670581205,
+    "cd_bias_model_same_faces": 0.0006521195923504161,
+    "pressure_rel_l2_mean": 0.19314874694825243,
+    "shear_rel_l2_mean": 0.2963793555500323
+  },
+  "abl_A_s44_test_cd": {
+    "n_runs": 50,
+    "cd_mare_official": 0.13996805624511063,
+    "cd_mare_truth_sampling": 0.13414766766943326,
+    "cd_mare_model_same_faces": 0.05453336615420735,
+    "cd_bias_model_same_faces": -0.031693830392933185,
+    "pressure_rel_l2_mean": 0.18919923512479514,
+    "shear_rel_l2_mean": 0.2956045102435352
+  },
+  "abl_A_s44_val_cd": {
+    "n_runs": 34,
+    "cd_mare_official": 0.11097967016565614,
+    "cd_mare_truth_sampling": 0.12415758668206299,
+    "cd_mare_model_same_faces": 0.06872098966471196,
+    "cd_bias_model_same_faces": -0.004393388248116495,
+    "pressure_rel_l2_mean": 0.19439881822151162,
+    "shear_rel_l2_mean": 0.3004584626089227
+  },
+  "abl_A_test_cd": {
+    "n_runs": 50,
+    "cd_mare_official": 0.14734664852327647,
+    "cd_mare_truth_sampling": 0.13414766766943326,
+    "cd_mare_model_same_faces": 0.05666091631569797,
+    "cd_bias_model_same_faces": -0.020431833050883526,
+    "pressure_rel_l2_mean": 0.1847466081141153,
+    "shear_rel_l2_mean": 0.28878650997770533
+  },
+  "abl_A_val_cd": {
+    "n_runs": 34,
+    "cd_mare_official": 0.11822245926546134,
+    "cd_mare_truth_sampling": 0.12415758668206299,
+    "cd_mare_model_same_faces": 0.07312374001801286,
+    "cd_bias_model_same_faces": -0.013988426553723192,
+    "pressure_rel_l2_mean": 0.18861119721264505,
+    "shear_rel_l2_mean": 0.29215282625531297
+  },
+  "abl_B_s43_test_cd": {
+    "n_runs": 50,
+    "cd_mare_official": 0.13988034207390657,
+    "cd_mare_truth_sampling": 0.13414766766943326,
+    "cd_mare_model_same_faces": 0.04411184489909575,
+    "cd_bias_model_same_faces": 0.009872251213259613,
+    "pressure_rel_l2_mean": 0.25181934998597627,
+    "shear_rel_l2_mean": 0.4255619706025394
+  },
+  "abl_B_s43_val_cd": {
+    "n_runs": 34,
+    "cd_mare_official": 0.12379865320418583,
+    "cd_mare_truth_sampling": 0.12415758668206299,
+    "cd_mare_model_same_faces": 0.055268415988072535,
+    "cd_bias_model_same_faces": 0.0014123015726079172,
+    "pressure_rel_l2_mean": 0.2570731262912021,
+    "shear_rel_l2_mean": 0.42796688379198305
+  },
+  "abl_B_s44_test_cd": {
+    "n_runs": 50,
+    "cd_mare_official": 0.14472124940006578,
+    "cd_mare_truth_sampling": 0.13414766766943326,
+    "cd_mare_model_same_faces": 0.03541376677346401,
+    "cd_bias_model_same_faces": 0.0034514871651066593,
+    "pressure_rel_l2_mean": 0.2421426334481887,
+    "shear_rel_l2_mean": 0.41296424327230546
+  },
+  "abl_B_s44_val_cd": {
+    "n_runs": 34,
+    "cd_mare_official": 0.12381430674519907,
+    "cd_mare_truth_sampling": 0.12415758668206299,
+    "cd_mare_model_same_faces": 0.05211811398303241,
+    "cd_bias_model_same_faces": 0.008625784951980648,
+    "pressure_rel_l2_mean": 0.24608293959280142,
+    "shear_rel_l2_mean": 0.4131906955768373
+  },
+  "abl_B_test_cd": {
+    "n_runs": 50,
+    "cd_mare_official": 0.1410004648300393,
+    "cd_mare_truth_sampling": 0.13414766766943326,
+    "cd_mare_model_same_faces": 0.03851260451131823,
+    "cd_bias_model_same_faces": 0.007882315679963758,
+    "pressure_rel_l2_mean": 0.2535331174571765,
+    "shear_rel_l2_mean": 0.4264905402818489
+  },
+  "abl_B_val_cd": {
+    "n_runs": 34,
+    "cd_mare_official": 0.11284225325253414,
+    "cd_mare_truth_sampling": 0.12415758668206299,
+    "cd_mare_model_same_faces": 0.05744220745573742,
+    "cd_bias_model_same_faces": 0.017119450182273285,
+    "pressure_rel_l2_mean": 0.2590474179923264,
+    "shear_rel_l2_mean": 0.4285433343501081
+  },
+  "abl_C_ens_test_cd": {
+    "n_runs": 50,
+    "cd_mare_official": 0.14010537892984623,
+    "cd_mare_truth_sampling": 0.13414766766943326,
+    "cd_mare_model_same_faces": 0.03502770137353389,
+    "cd_bias_model_same_faces": 0.007068684686110003,
+    "pressure_rel_l2_mean": 0.23012935524077519,
+    "shear_rel_l2_mean": 0.40540599555707585
+  },
+  "abl_C_ens_val_cd": {
+    "n_runs": 34,
+    "cd_mare_official": 0.11809396955541394,
+    "cd_mare_truth_sampling": 0.12415758668206299,
+    "cd_mare_model_same_faces": 0.05040077049335752,
+    "cd_bias_model_same_faces": 0.009052512235620622,
+    "pressure_rel_l2_mean": 0.23425830329517475,
+    "shear_rel_l2_mean": 0.40657004092914834
+  },
+  "abl_D_test_cd": {
+    "n_runs": 50,
+    "cd_mare_official": 0.13642730748123502,
+    "cd_mare_truth_sampling": 0.13414766766943326,
+    "cd_mare_model_same_faces": 0.044098792018688784,
+    "cd_bias_model_same_faces": -0.0031863931460807088,
+    "pressure_rel_l2_mean": 0.19479113280295407,
+    "shear_rel_l2_mean": 0.31242454222223215
+  },
+  "abl_D_val_cd": {
+    "n_runs": 34,
+    "cd_mare_official": 0.11849588463474987,
+    "cd_mare_truth_sampling": 0.12415758668206299,
+    "cd_mare_model_same_faces": 0.06112477274465342,
+    "cd_bias_model_same_faces": 0.0060073697755144905,
+    "pressure_rel_l2_mean": 0.19886197055437105,
+    "shear_rel_l2_mean": 0.31650103266395063
+  }
+}
